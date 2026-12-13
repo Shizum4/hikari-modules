@@ -1,0 +1,4335 @@
+{
+ "format": 1,
+ "name": "Hikari Modules",
+ "updated": 1797142641808,
+ "categories": [
+  "Players",
+  "Themes",
+  "Sources",
+  "Anime & games",
+  "Glass",
+  "Vinyl & discs",
+  "Cassette & tape",
+  "Retro & terminal",
+  "Minimal",
+  "Lossless"
+ ],
+ "chart": [
+  "1572945147220467833",
+  "1579988114695524462",
+  "1573599909163176006",
+  "1574047132648869968",
+  "1579141479723700317",
+  "1580763576069529761",
+  "1571186959169093854",
+  "1572060423400980641"
+ ],
+ "popular": [
+  "1572945147220467833",
+  "1579988114695524462",
+  "1577445288690589706",
+  "1572060423400980642",
+  "1573599909163176006",
+  "1574047132648869968",
+  "1579141479723700317",
+  "1580763576069529761",
+  "1578841748350963843",
+  "1581410975205298446",
+  "1579088419806646282",
+  "1581555612104523808",
+  "1571186959169093853",
+  "1571186959169093854",
+  "1572060423400980641",
+  "1572060423400980643",
+  "1572060423400980644",
+  "1572753661086539807",
+  "1572753661086539808",
+  "1572753661086539809"
+ ],
+ "collections": {
+  "hi_res": [
+   "1566880351471669374",
+   "1574136721560305894",
+   "1580800212082098187",
+   "1581310088520405166"
+  ],
+  "minigame": [
+   "1573293432766603395",
+   "1575440951919509577",
+   "1576582070061375579",
+   "1577794448941781134"
+  ],
+  "must_have": [
+   "1572945147220467833",
+   "1579988114695524462",
+   "1573599909163176006",
+   "1574047132648869968",
+   "1579141479723700317"
+  ]
+ },
+ "modules": [
+  {
+   "id": "1566880351471669373",
+   "slug": "studio-noir",
+   "name": "Studio Noir",
+   "moduleId": "studio-noir",
+   "version": "1.0",
+   "author": "Hddd",
+   "description": "Editorial now-playing screen: big cover, heavy left-aligned title, synced lyrics and a thick seek bar",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/studio-noir/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/studio-noir/preview-1.webp",
+    "media/studio-noir/preview-2.webp",
+    "media/studio-noir/preview-3.webp"
+   ],
+   "zip": "modules/studio-noir/studio-noir-1-0.zip",
+   "size": 627,
+   "updated": 1793643787020,
+   "versions": 1,
+   "origin": {
+    "post": "1566880351471669373",
+    "title": "Studio Noir",
+    "file": "studio-noir.zip"
+   }
+  },
+  {
+   "id": "1571186959169093853",
+   "slug": "afterglow-frequency",
+   "name": "AFTERGLOW / Frequency",
+   "moduleId": "afterglow-frequency",
+   "version": "1.47",
+   "author": "OpenAI",
+   "description": "Layered ambient backdrop and subtle cover reactions. Removes the coverPop song-change keyframe to reduce stutter when skipping tracks, relying on the normal smooth state transition instead. Pause and resume size changes remain persistent with no separate play/pause keyframe animation. Keeps the bottom synced-lyrics capsule, default lyrics size and 5px blur; no visualizer.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/afterglow-frequency/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/afterglow-frequency/preview-1.webp",
+    "media/afterglow-frequency/preview-2.webp",
+    "media/afterglow-frequency/preview-3.webp",
+    "media/afterglow-frequency/preview-4.webp",
+    "media/afterglow-frequency/preview-5.webp",
+    "media/afterglow-frequency/preview-6.webp",
+    "media/afterglow-frequency/preview-7.webp",
+    "media/afterglow-frequency/preview-8.webp"
+   ],
+   "zip": "modules/afterglow-frequency/afterglow-frequency-1-47.zip",
+   "size": 1281,
+   "updated": 1794670562308,
+   "versions": 1,
+   "origin": {
+    "post": "1571186959169093853",
+    "title": "AURORA MODULE",
+    "file": "AURORA.zip"
+   }
+  },
+  {
+   "id": "1571433608177123449",
+   "slug": "apple-karaoke-player",
+   "name": "Apple Karaoke",
+   "moduleId": "apple-karaoke-player",
+   "version": "1.0",
+   "author": "Community",
+   "description": "Apple Music–inspired now playing with smooth karaoke lyrics animation, frosted glass panels, and elegant transitions",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/apple-karaoke-player/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/apple-karaoke-player/preview-1.webp"
+   ],
+   "zip": "modules/apple-karaoke-player/apple-karaoke-player-1-0.zip",
+   "size": 1019417,
+   "updated": 1794729418476,
+   "versions": 1,
+   "origin": {
+    "post": "1571433608177123449",
+    "title": "Now playing module made with Ai",
+    "file": "apple-karaoke.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1571884479008604301",
+   "slug": "aurora-flagship",
+   "name": "Aurora Flagship",
+   "moduleId": "aurora-flagship",
+   "version": "1.0",
+   "author": "Community",
+   "description": "The flagship player with a cover-adaptive ambient background, enlargeable cover and fully adjustable blur.",
+   "kind": "look",
+   "tags": [
+    "Themes"
+   ],
+   "icon": "media/aurora-flagship/icon.webp",
+   "banner": "media/aurora-flagship/banner.webp",
+   "previews": [
+    "media/aurora-flagship/preview-1.webp",
+    "media/aurora-flagship/preview-2.webp"
+   ],
+   "zip": "modules/aurora-flagship/aurora-flagship-1-0.zip",
+   "size": 51430,
+   "updated": 1794836863997,
+   "versions": 1,
+   "origin": {
+    "post": "1571884479008604301",
+    "title": "Player background customisation",
+    "file": "aurora-flagship.zip"
+   }
+  },
+  {
+   "id": "1571884479008604302",
+   "slug": "aurora-glass-deep",
+   "name": "Aurora Glass Deep",
+   "moduleId": "aurora-glass-deep",
+   "version": "1.8",
+   "author": "Community",
+   "description": "Deep glass player: cover-adaptive moving background with custom colour, contrast and blur, three type styles, cover sizes and an enlarged edge-to-edge cover that melts into the blur.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/aurora-glass-deep/icon.webp",
+   "banner": "media/aurora-glass-deep/banner.webp",
+   "previews": [
+    "media/aurora-glass-deep/preview-1.webp",
+    "media/aurora-glass-deep/preview-2.webp"
+   ],
+   "zip": "modules/aurora-glass-deep/aurora-glass-deep-1-8.zip",
+   "size": 1617533,
+   "updated": 1794853479689,
+   "versions": 1,
+   "origin": {
+    "post": "1571884479008604301",
+    "title": "Player background customisation",
+    "file": "aurora-glass-deep-figtree_4.zip"
+   }
+  },
+  {
+   "id": "1571186959169093854",
+   "slug": "crystal-glass",
+   "name": "Crystal Glass",
+   "moduleId": "crystal-glass",
+   "version": "3.3",
+   "author": "Community",
+   "description": "Liquid glass bars + a full-bleed cover player",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/crystal-glass/icon.webp",
+   "banner": "media/crystal-glass/banner.webp",
+   "previews": [
+    "media/crystal-glass/preview-1.webp",
+    "media/crystal-glass/preview-2.webp",
+    "media/crystal-glass/preview-3.webp",
+    "media/crystal-glass/preview-4.webp",
+    "media/crystal-glass/preview-5.webp",
+    "media/crystal-glass/preview-6.webp",
+    "media/crystal-glass/preview-7.webp",
+    "media/crystal-glass/preview-8.webp"
+   ],
+   "zip": "modules/crystal-glass/crystal-glass-3-3.zip",
+   "size": 38149,
+   "updated": 1794895950635,
+   "versions": 1,
+   "origin": {
+    "post": "1571186959169093853",
+    "title": "AURORA MODULE",
+    "file": "crystal-glass_9.zip"
+   }
+  },
+  {
+   "id": "1572060423400980641",
+   "slug": "crystal-glass-bar",
+   "name": "Crystal Glass (bar only)",
+   "moduleId": "crystal-glass-bar",
+   "version": "3.3",
+   "author": "Community",
+   "description": "Liquid glass bars only. The player is left untouched.",
+   "kind": "look",
+   "tags": [
+    "Themes",
+    "Glass"
+   ],
+   "icon": "media/crystal-glass-bar/icon.webp",
+   "banner": "media/crystal-glass-bar/banner.webp",
+   "previews": [
+    "media/crystal-glass-bar/preview-1.webp",
+    "media/crystal-glass-bar/preview-2.webp",
+    "media/crystal-glass-bar/preview-3.webp",
+    "media/crystal-glass-bar/preview-4.webp",
+    "media/crystal-glass-bar/preview-5.webp",
+    "media/crystal-glass-bar/preview-6.webp",
+    "media/crystal-glass-bar/preview-7.webp",
+    "media/crystal-glass-bar/preview-8.webp"
+   ],
+   "zip": "modules/crystal-glass-bar/crystal-glass-bar-3-3.zip",
+   "size": 31252,
+   "updated": 1794912359214,
+   "versions": 1,
+   "origin": {
+    "post": "1572060423400980641",
+    "title": "BitGlass",
+    "file": "crystal-glass-bar-only.zip"
+   }
+  },
+  {
+   "id": "1566880351471669374",
+   "slug": "mochy-forest-elite",
+   "name": "Mochy Forest Elite",
+   "moduleId": "mochy-forest-elite",
+   "version": "1.0",
+   "author": "Community",
+   "description": "Deep green lossless player with format chip and large title",
+   "kind": "source",
+   "tags": [
+    "Sources",
+    "Lossless"
+   ],
+   "icon": "media/mochy-forest-elite/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/mochy-forest-elite/preview-1.webp",
+    "media/mochy-forest-elite/preview-2.webp",
+    "media/mochy-forest-elite/preview-3.webp"
+   ],
+   "zip": "modules/mochy-forest-elite/mochy-forest-elite-1-0.zip",
+   "size": 1266,
+   "updated": 1795072522348,
+   "versions": 1,
+   "origin": {
+    "post": "1566880351471669373",
+    "title": "Studio Noir",
+    "file": "Mochy-Forest-Elite_1.zip"
+   }
+  },
+  {
+   "id": "1572060423400980642",
+   "slug": "mochy-starship-console",
+   "name": "Mochy Starship Console",
+   "moduleId": "mochy-starship-console",
+   "version": "1.0",
+   "author": "Community",
+   "description": "Bridge console: panelled readouts, separate time panels, dot visualiser",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/mochy-starship-console/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/mochy-starship-console/preview-1.webp",
+    "media/mochy-starship-console/preview-2.webp",
+    "media/mochy-starship-console/preview-3.webp",
+    "media/mochy-starship-console/preview-4.webp",
+    "media/mochy-starship-console/preview-5.webp",
+    "media/mochy-starship-console/preview-6.webp",
+    "media/mochy-starship-console/preview-7.webp",
+    "media/mochy-starship-console/preview-8.webp"
+   ],
+   "zip": "modules/mochy-starship-console/mochy-starship-console-1-0.zip",
+   "size": 1648,
+   "updated": 1795075066870,
+   "versions": 2,
+   "origin": {
+    "post": "1572060423400980641",
+    "title": "BitGlass",
+    "file": "Mochy-Starship-Console.zip"
+   }
+  },
+  {
+   "id": "1572060423400980643",
+   "slug": "mochy-termux-player",
+   "name": "Mochy Termux Player",
+   "moduleId": "mochy-termux-player",
+   "version": "1.1",
+   "author": "Community",
+   "description": "Termux/ncmpcpp-style player: prompt line, [STREAM] readout, round buttons and tmux status bar over a wallpaper",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/mochy-termux-player/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/mochy-termux-player/preview-1.webp",
+    "media/mochy-termux-player/preview-2.webp",
+    "media/mochy-termux-player/preview-3.webp",
+    "media/mochy-termux-player/preview-4.webp",
+    "media/mochy-termux-player/preview-5.webp",
+    "media/mochy-termux-player/preview-6.webp",
+    "media/mochy-termux-player/preview-7.webp",
+    "media/mochy-termux-player/preview-8.webp"
+   ],
+   "zip": "modules/mochy-termux-player/mochy-termux-player-1-1.zip",
+   "size": 1089127,
+   "updated": 1795075066870,
+   "versions": 1,
+   "origin": {
+    "post": "1572060423400980641",
+    "title": "BitGlass",
+    "file": "Mochy-Termux-Player_1.zip"
+   }
+  },
+  {
+   "id": "1572060423400980644",
+   "slug": "mochy-termux-ncmpcpp",
+   "name": "Mochy Termux ncmpcpp",
+   "moduleId": "mochy-termux-ncmpcpp",
+   "version": "1.0",
+   "author": "Community",
+   "description": "ncmpcpp-style Termux player on a blurred, green-tinted cover background",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/mochy-termux-ncmpcpp/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/mochy-termux-ncmpcpp/preview-1.webp",
+    "media/mochy-termux-ncmpcpp/preview-2.webp",
+    "media/mochy-termux-ncmpcpp/preview-3.webp",
+    "media/mochy-termux-ncmpcpp/preview-4.webp",
+    "media/mochy-termux-ncmpcpp/preview-5.webp",
+    "media/mochy-termux-ncmpcpp/preview-6.webp",
+    "media/mochy-termux-ncmpcpp/preview-7.webp",
+    "media/mochy-termux-ncmpcpp/preview-8.webp"
+   ],
+   "zip": "modules/mochy-termux-ncmpcpp/mochy-termux-ncmpcpp-1-0.zip",
+   "size": 1554,
+   "updated": 1795075066870,
+   "versions": 1,
+   "origin": {
+    "post": "1572060423400980641",
+    "title": "BitGlass",
+    "file": "Mochy-Termux-ncmpcpp.zip"
+   }
+  },
+  {
+   "id": "1572753661086539807",
+   "slug": "vinyl-wave-player-large",
+   "name": "Vinyl Wave Player · Cỡ Lớn",
+   "moduleId": "vinyl-wave-player-large",
+   "version": "1.9.18-L1",
+   "author": "sahara",
+   "description": "Bản tối ưu cho Kích cỡ hiển thị = Lớn (≈320×710 dp): bố cục dọc và ngang thu gọn để không bị cắt nút phát, cụm tim/shuffle và tiêu đề. / Large display-size build of Vinyl Wave Player 1.9.18.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/vinyl-wave-player-large/icon.webp",
+   "banner": "media/vinyl-wave-player-large/banner.webp",
+   "previews": [
+    "media/vinyl-wave-player-large/preview-1.webp",
+    "media/vinyl-wave-player-large/preview-2.webp",
+    "media/vinyl-wave-player-large/preview-3.webp",
+    "media/vinyl-wave-player-large/preview-4.webp",
+    "media/vinyl-wave-player-large/preview-5.webp",
+    "media/vinyl-wave-player-large/preview-6.webp",
+    "media/vinyl-wave-player-large/preview-7.webp",
+    "media/vinyl-wave-player-large/preview-8.webp"
+   ],
+   "zip": "modules/vinyl-wave-player-large/vinyl-wave-player-large-1-9-18-l1.zip",
+   "size": 308188,
+   "updated": 1795083547407,
+   "versions": 1,
+   "origin": {
+    "post": "1572753661086539807",
+    "title": "Vinyl wave",
+    "file": "vinyl-wave-player-large_v1_9_18-L1.zip"
+   }
+  },
+  {
+   "id": "1572753661086539808",
+   "slug": "vinyl-wave-player-small",
+   "name": "Vinyl Wave Player · Cỡ Nhỏ",
+   "moduleId": "vinyl-wave-player-small",
+   "version": "1.9.18-S3",
+   "author": "sahara",
+   "description": "Bản cho Kích cỡ hiển thị = Nhỏ (≈423×941 dp): dọc phóng 1,175 lần, ngang phóng 1,2 lần so với Tiêu chuẩn nên tỉ lệ trên màn hình y hệt. / Small display-size build of Vinyl Wave Player 1.9.18.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/vinyl-wave-player-small/icon.webp",
+   "banner": "media/vinyl-wave-player-small/banner.webp",
+   "previews": [
+    "media/vinyl-wave-player-small/preview-1.webp",
+    "media/vinyl-wave-player-small/preview-2.webp",
+    "media/vinyl-wave-player-small/preview-3.webp",
+    "media/vinyl-wave-player-small/preview-4.webp",
+    "media/vinyl-wave-player-small/preview-5.webp",
+    "media/vinyl-wave-player-small/preview-6.webp",
+    "media/vinyl-wave-player-small/preview-7.webp",
+    "media/vinyl-wave-player-small/preview-8.webp"
+   ],
+   "zip": "modules/vinyl-wave-player-small/vinyl-wave-player-small-1-9-18-s3.zip",
+   "size": 308015,
+   "updated": 1795084164012,
+   "versions": 1,
+   "origin": {
+    "post": "1572753661086539807",
+    "title": "Vinyl wave",
+    "file": "vinyl-wave-player-small_v1_9_18-S3.zip"
+   }
+  },
+  {
+   "id": "1572753661086539809",
+   "slug": "vinyl-wave-player",
+   "name": "Vinyl Wave Player",
+   "moduleId": "vinyl-wave-player",
+   "version": "1.9.18",
+   "author": "sahara",
+   "description": "Light player with a rounded cover, spinning vinyl, a slim side rail and a smooth wavy seek line. v1.9.18: repeat icon follows the cover colour without a disc behind it; the three equalizer bars in the portrait tab now always move with the music. v1.9.17: portrait rail and landscape panel each have separate Effects and Motion toggles (all off = fully still). v1.9.16: small progress bar is a live seek bar in landscape only. v1.9.15: smoother pause for the wave line and side bars.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/vinyl-wave-player/icon.webp",
+   "banner": "media/vinyl-wave-player/banner.webp",
+   "previews": [
+    "media/vinyl-wave-player/preview-1.webp",
+    "media/vinyl-wave-player/preview-2.webp",
+    "media/vinyl-wave-player/preview-3.webp",
+    "media/vinyl-wave-player/preview-4.webp",
+    "media/vinyl-wave-player/preview-5.webp",
+    "media/vinyl-wave-player/preview-6.webp",
+    "media/vinyl-wave-player/preview-7.webp",
+    "media/vinyl-wave-player/preview-8.webp"
+   ],
+   "zip": "modules/vinyl-wave-player/vinyl-wave-player-1-9-18.zip",
+   "size": 307700,
+   "updated": 1795084750901,
+   "versions": 1,
+   "origin": {
+    "post": "1572753661086539807",
+    "title": "Vinyl wave",
+    "file": "vinyl-wave-player-v1_9_18_sahara.zip"
+   }
+  },
+  {
+   "id": "1572910020322918420",
+   "slug": "manga-comic-player",
+   "name": "💥 Comic Action / Manga",
+   "moduleId": "manga-comic-player",
+   "version": "3.4",
+   "author": "Rotty Music",
+   "description": "Spider-Verse pop-art graphic novel — beat-reactive yellow halftone shader, authentic white comic paper panels, flowing comic dialogue lyrics, and high-contrast fuse timeline",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/manga-comic-player/icon.webp",
+   "banner": "media/manga-comic-player/banner.webp",
+   "previews": [
+    "media/manga-comic-player/preview-1.webp",
+    "media/manga-comic-player/preview-2.webp"
+   ],
+   "zip": "modules/manga-comic-player/manga-comic-player-3-4.zip",
+   "size": 530612,
+   "updated": 1795086673891,
+   "versions": 1,
+   "origin": {
+    "post": "1572910020322918420",
+    "title": "Comic action_manga type player",
+    "file": "manga-comic-player_1.zip"
+   }
+  },
+  {
+   "id": "1572957290875719820",
+   "slug": "cd-y2k",
+   "name": "CD Y2K",
+   "moduleId": "cd-y2k",
+   "version": "3.0",
+   "author": "CD Y2K",
+   "description": "Estuche de CD con stickers gastados, disco girando y letra en pantalla. Vertical y horizontal.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Anime & games"
+   ],
+   "icon": "media/cd-y2k/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/cd-y2k/preview-1.webp",
+    "media/cd-y2k/preview-2.webp",
+    "media/cd-y2k/preview-3.webp",
+    "media/cd-y2k/preview-4.webp",
+    "media/cd-y2k/preview-5.webp",
+    "media/cd-y2k/preview-6.webp",
+    "media/cd-y2k/preview-7.webp"
+   ],
+   "zip": "modules/cd-y2k/cd-y2k-3-0.zip",
+   "size": 1301204,
+   "updated": 1795093779908,
+   "versions": 1,
+   "origin": {
+    "post": "1572957290875719820",
+    "title": "CD 2yk Update v2",
+    "file": "cd-y2k-mochy-v3-0.zip"
+   }
+  },
+  {
+   "id": "1572957290875719821",
+   "slug": "pixel-cd",
+   "name": "Pixel CD",
+   "moduleId": "pixel-cd",
+   "version": "3.4",
+   "author": "Pixel CD",
+   "description": "Estuche de CD con portada girando. Pack de stickers Pixel art (por defecto) o Y2K, desde ajustes.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Retro & terminal"
+   ],
+   "icon": "media/pixel-cd/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/pixel-cd/preview-1.webp",
+    "media/pixel-cd/preview-2.webp",
+    "media/pixel-cd/preview-3.webp",
+    "media/pixel-cd/preview-4.webp",
+    "media/pixel-cd/preview-5.webp",
+    "media/pixel-cd/preview-6.webp",
+    "media/pixel-cd/preview-7.webp"
+   ],
+   "zip": "modules/pixel-cd/pixel-cd-3-4.zip",
+   "size": 1235541,
+   "updated": 1795104205611,
+   "versions": 1,
+   "origin": {
+    "post": "1572957290875719820",
+    "title": "CD 2yk Update v2",
+    "file": "pixel-cd-v3-4.zip"
+   }
+  },
+  {
+   "id": "1572945147220467833",
+   "slug": "mochy-jarvis-hud",
+   "name": "Mochy JARVIS HUD",
+   "moduleId": "mochy-jarvis-hud",
+   "version": "2.6",
+   "author": "Community",
+   "description": "Iron Man-style holographic HUD: spinning hologram, glass lyrics panel, live spectrum, amber play key",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/mochy-jarvis-hud/icon.webp",
+   "banner": "media/mochy-jarvis-hud/banner.webp",
+   "previews": [
+    "media/mochy-jarvis-hud/preview-1.webp",
+    "media/mochy-jarvis-hud/preview-2.webp",
+    "media/mochy-jarvis-hud/preview-3.webp",
+    "media/mochy-jarvis-hud/preview-4.webp",
+    "media/mochy-jarvis-hud/preview-5.webp",
+    "media/mochy-jarvis-hud/preview-6.webp",
+    "media/mochy-jarvis-hud/preview-7.webp",
+    "media/mochy-jarvis-hud/preview-8.webp"
+   ],
+   "zip": "modules/mochy-jarvis-hud/mochy-jarvis-hud-2-6.zip",
+   "size": 2205250,
+   "updated": 1795143195450,
+   "versions": 4,
+   "origin": {
+    "post": "1572945147220467833",
+    "title": "Futuristic ironman inspired player",
+    "file": "Mochy-JARVIS-HUD.mochyymodule_5.zip"
+   }
+  },
+  {
+   "id": "1573293432766603395",
+   "slug": "tape-trader-chart",
+   "name": "Tape · Trader Chart",
+   "moduleId": "tape-trader-chart",
+   "version": "1.7.1",
+   "author": "ProfitableYeno",
+   "description": "MOCHY/STOCKS with a live price that moves with the music. Full-width candles, moving averages, Bollinger bands, volume and RSI, with the newest candle pulsing on every beat. Buy mochy stocks now!!11!!! Get rich Four indicator sets: Classic plus Trend, Levels and Flow packs (3 indicators each).",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Cassette & tape"
+   ],
+   "icon": "media/tape-trader-chart/icon.webp",
+   "banner": "media/tape-trader-chart/banner.webp",
+   "previews": [
+    "media/tape-trader-chart/preview-1.webp"
+   ],
+   "zip": "modules/tape-trader-chart/tape-trader-chart-1-7-1.zip",
+   "size": 213029,
+   "updated": 1795172784750,
+   "versions": 1,
+   "origin": {
+    "post": "1573293432766603395",
+    "title": "Tape Trader Chart lmao",
+    "file": "tape-trader-chart_v1_7_1.zip"
+   }
+  },
+  {
+   "id": "1573473748936298597",
+   "slug": "glass-vinyl-player",
+   "name": "Glass Vinyl Player",
+   "moduleId": "glass-vinyl-player",
+   "version": "2.5.6",
+   "author": "sahara",
+   "description": "Frosted-glass turntable: a translucent vinyl slides out of the album cover, the tonearm lands on it while playing, and light, shadow and colours follow the cover. Includes a full turntable deck, round transport buttons, lyrics, curved or straight seek bar. Light and dark.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Vinyl & discs",
+    "Anime & games"
+   ],
+   "icon": "media/glass-vinyl-player/icon.webp",
+   "banner": "media/glass-vinyl-player/banner.webp",
+   "previews": [],
+   "zip": "modules/glass-vinyl-player/glass-vinyl-player-2-5-6.zip",
+   "size": 535216,
+   "updated": 1795215789970,
+   "versions": 1,
+   "origin": {
+    "post": "1573473748936298597",
+    "title": "Glass vinyl",
+    "file": "glass-vinyl-player-v2_5_6.zip"
+   }
+  },
+  {
+   "id": "1573561657467084920",
+   "slug": "mochy-retro-cassette-deck",
+   "name": "Retro Cassette Deck",
+   "moduleId": "mochy-retro-cassette-deck",
+   "version": "1.3.0",
+   "author": "Zel",
+   "description": "Retro cassette deck with transparent cassette body cutout, segmented retro bar visualizer, lyrics highlight, and equalized 5-option colour palettes across all sections.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Cassette & tape",
+    "Retro & terminal"
+   ],
+   "icon": "media/mochy-retro-cassette-deck/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/mochy-retro-cassette-deck/preview-1.webp"
+   ],
+   "zip": "modules/mochy-retro-cassette-deck/mochy-retro-cassette-deck-1-3-0.zip",
+   "size": 827291,
+   "updated": 1795258157985,
+   "versions": 1,
+   "origin": {
+    "post": "1573561657467084920",
+    "title": "📻 Retro Deck",
+    "file": "Retro_Deck_v1.2.zip"
+   }
+  },
+  {
+   "id": "1573799711545229495",
+   "slug": "cozy-pink",
+   "name": "Cozy Pink",
+   "moduleId": "cozy-pink",
+   "version": "1.9",
+   "author": "Community",
+   "description": "Soft pastel player: 3D vinyl with tonearm + character, wavy seek bar, star spread on like, choose frosted / liquid / normal glass",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Vinyl & discs"
+   ],
+   "icon": "media/cozy-pink/icon.webp",
+   "banner": "media/cozy-pink/banner.webp",
+   "previews": [
+    "media/cozy-pink/preview-1.webp",
+    "media/cozy-pink/preview-2.webp",
+    "media/cozy-pink/preview-3.webp",
+    "media/cozy-pink/preview-4.webp"
+   ],
+   "zip": "modules/cozy-pink/cozy-pink-1-9.zip",
+   "size": 397215,
+   "updated": 1795293491017,
+   "versions": 1,
+   "origin": {
+    "post": "1573799711545229495",
+    "title": "Cozy Pastel Pink music player",
+    "file": "cozy-pink.zip"
+   }
+  },
+  {
+   "id": "1573942862821859389",
+   "slug": "habibur-luminous-dock",
+   "name": "Luminous Dock",
+   "moduleId": "habibur-luminous-dock",
+   "version": "1.2",
+   "author": "Habibur",
+   "description": "ColorOS-inspired luminous glass dock with elastic drag stretch and corrected rounded clipping",
+   "kind": "look",
+   "tags": [
+    "Themes",
+    "Glass"
+   ],
+   "icon": "media/habibur-luminous-dock/icon.webp",
+   "banner": "media/habibur-luminous-dock/banner.webp",
+   "previews": [
+    "media/habibur-luminous-dock/preview-1.webp"
+   ],
+   "zip": "modules/habibur-luminous-dock/habibur-luminous-dock-1-2.zip",
+   "size": 82512,
+   "updated": 1795327645093,
+   "versions": 1,
+   "origin": {
+    "post": "1573942862821859389",
+    "title": "✨ LUMINOUS DOCK v1.2 — ELASTIC EDITION",
+    "file": "Luminous-Dock-v1.2-Elastic.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1573682060886020196",
+   "slug": "yeno-orbit-tablet-32",
+   "name": "Yeno’s Orbit Tablet Support 3:2",
+   "moduleId": "yeno-orbit-tablet-32",
+   "version": "1.4.2",
+   "author": "Yeno",
+   "description": "Tablet edition for Tablet 3:2 screens: the whole player is scaled up and the sky fills the screen. Your music in orbit. A circular cover ringed by a visualizer that glows brighter as the song plays, a progress arc with a glowing moon, a twinkling starfield, a live seek bar and controls on frosted glass. v2.0: make it yours - 6 colour themes, 4 visualizer rings, sky, seek bar, controls, title and lyrics styles, spinning cover, song change animations, background variants, plus the queue bar and audio format badge. New: galaxy, black hole, deep nebula and aurora backgrounds. Tap the artist name or the song title to open their page. Top and bottom padding sliders fit the player to any screen.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/yeno-orbit-tablet-32/icon.webp",
+   "banner": "media/yeno-orbit-tablet-32/banner.webp",
+   "previews": [
+    "media/yeno-orbit-tablet-32/preview-1.webp",
+    "media/yeno-orbit-tablet-32/preview-2.webp",
+    "media/yeno-orbit-tablet-32/preview-3.webp",
+    "media/yeno-orbit-tablet-32/preview-4.webp",
+    "media/yeno-orbit-tablet-32/preview-5.webp",
+    "media/yeno-orbit-tablet-32/preview-6.webp",
+    "media/yeno-orbit-tablet-32/preview-7.webp",
+    "media/yeno-orbit-tablet-32/preview-8.webp"
+   ],
+   "zip": "modules/yeno-orbit-tablet-32/yeno-orbit-tablet-32-1-4-2.zip",
+   "size": 571501,
+   "updated": 1795346472101,
+   "versions": 1,
+   "origin": {
+    "post": "1573682060886020196",
+    "title": "Orbit Music Player Module",
+    "file": "yenos-orbit_tablet-support-32_v1_4_2.zip"
+   }
+  },
+  {
+   "id": "1574071731386318878",
+   "slug": "mochy-triple-cover-depth",
+   "name": "TRIPLE COVER · Liquid Glass",
+   "moduleId": "mochy-triple-cover-depth",
+   "version": "1.9.0",
+   "author": "OpenAI",
+   "description": "Liquid glass triple-layer live cover (blurred aura, dreamy mid layer, crisp foreground) in a compact frosted card with synced lyrics.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/mochy-triple-cover-depth/icon.webp",
+   "banner": "media/mochy-triple-cover-depth/banner.webp",
+   "previews": [
+    "media/mochy-triple-cover-depth/preview-1.webp"
+   ],
+   "zip": "modules/mochy-triple-cover-depth/mochy-triple-cover-depth-1-9-0.zip",
+   "size": 85834,
+   "updated": 1795358345601,
+   "versions": 1,
+   "origin": {
+    "post": "1574071731386318878",
+    "title": "TRIPLE COVER-liquid glass v9",
+    "file": "MOCHY-TRIPLE-COVER-LIQUID-GLASS-V9_mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1574132505311715349",
+   "slug": "obsidian-glass",
+   "name": "Obsidian Glass",
+   "moduleId": "obsidian-glass",
+   "version": "1.0.0",
+   "author": "MJ",
+   "description": "Frosted-glass player: frosted disc, previous/next covers, two-colour top light, blurred-artwork backdrop, blend mode, real seek bar",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Vinyl & discs"
+   ],
+   "icon": "media/obsidian-glass/icon.webp",
+   "banner": "media/obsidian-glass/banner.webp",
+   "previews": [
+    "media/obsidian-glass/preview-1.webp",
+    "media/obsidian-glass/preview-2.webp",
+    "media/obsidian-glass/preview-3.webp"
+   ],
+   "zip": "modules/obsidian-glass/obsidian-glass-1-0-0.zip",
+   "size": 777813,
+   "updated": 1795372835234,
+   "versions": 1,
+   "origin": {
+    "post": "1574132505311715349",
+    "title": "Obsidian player",
+    "file": "obsidian-glass.zip"
+   }
+  },
+  {
+   "id": "1573928756387774615",
+   "slug": "sn-haze",
+   "name": "Sn-Haze",
+   "moduleId": "Sn-Haze",
+   "version": "1.5.3",
+   "author": "Solora N",
+   "description": "A clean Spotify-style now playing screen on a heavily blurred album cover: sharp square cover with a soft shadow, title and artist with a like heart, a thin seek line with a round knob, and a big white play button.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games",
+    "Minimal"
+   ],
+   "icon": "media/sn-haze/icon.webp",
+   "banner": "media/sn-haze/banner.webp",
+   "previews": [
+    "media/sn-haze/preview-1.webp",
+    "media/sn-haze/preview-2.webp",
+    "media/sn-haze/preview-3.webp",
+    "media/sn-haze/preview-4.webp",
+    "media/sn-haze/preview-5.webp",
+    "media/sn-haze/preview-6.webp",
+    "media/sn-haze/preview-7.webp",
+    "media/sn-haze/preview-8.webp"
+   ],
+   "zip": "modules/sn-haze/sn-haze-1-5-3.zip",
+   "size": 184257,
+   "updated": 1795393036964,
+   "versions": 1,
+   "origin": {
+    "post": "1573928756387774615",
+    "title": "Sn-Haze",
+    "file": "Sn-Haze.zip"
+   }
+  },
+  {
+   "id": "1574136721560305894",
+   "slug": "mochy-omni-2026-flagship",
+   "name": "Mochy Omni 2026 Flagship",
+   "moduleId": "mochy-omni-2026-flagship",
+   "version": "3.2",
+   "author": "Kuldeep Singh",
+   "description": "Fixed visible stickers (nested `when` conditions) + 5 brand-new custom stickers (Stark MK-85, Hi-Res Gold, Omni 2026, Advisory, Vinyl Club) + Glowing Lyrics Pill",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Lossless"
+   ],
+   "icon": "media/mochy-omni-2026-flagship/icon.webp",
+   "banner": "media/mochy-omni-2026-flagship/banner.webp",
+   "previews": [
+    "media/mochy-omni-2026-flagship/preview-1.webp"
+   ],
+   "zip": "modules/mochy-omni-2026-flagship/mochy-omni-2026-flagship-3-2.zip",
+   "size": 843551,
+   "updated": 1795402389444,
+   "versions": 1,
+   "origin": {
+    "post": "1574136721560305894",
+    "title": "Lumen player",
+    "file": "Mochy-2026-Flagship-OmniPlayer_1_4.zip"
+   }
+  },
+  {
+   "id": "1573599909163176006",
+   "slug": "vitro-player",
+   "name": "VitroPlayer",
+   "moduleId": "vitro-player",
+   "version": "1.1",
+   "author": "alec",
+   "description": "Stylized player, with a clean look.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Minimal"
+   ],
+   "icon": "media/vitro-player/icon.webp",
+   "banner": "media/vitro-player/banner.webp",
+   "previews": [
+    "media/vitro-player/preview-1.webp",
+    "media/vitro-player/preview-2.webp",
+    "media/vitro-player/preview-3.webp",
+    "media/vitro-player/preview-4.webp",
+    "media/vitro-player/preview-5.webp",
+    "media/vitro-player/preview-6.webp",
+    "media/vitro-player/preview-7.webp",
+    "media/vitro-player/preview-8.webp"
+   ],
+   "zip": "modules/vitro-player/vitro-player-1-1.zip",
+   "size": 743356,
+   "updated": 1795404702972,
+   "versions": 2,
+   "origin": {
+    "post": "1573599909163176006",
+    "title": "VitroPlayer",
+    "file": "vitroplayer-1.1.zip"
+   }
+  },
+  {
+   "id": "1572060423400980645",
+   "slug": "crystal-glass-2",
+   "name": "BitGlass",
+   "moduleId": "crystal-glass",
+   "version": "5.7",
+   "author": "cannavis",
+   "description": "Liquid glass bars + a full-bleed cover player",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/crystal-glass-2/icon.webp",
+   "banner": "media/crystal-glass-2/banner.webp",
+   "previews": [
+    "media/crystal-glass-2/preview-1.webp",
+    "media/crystal-glass-2/preview-2.webp",
+    "media/crystal-glass-2/preview-3.webp",
+    "media/crystal-glass-2/preview-4.webp",
+    "media/crystal-glass-2/preview-5.webp",
+    "media/crystal-glass-2/preview-6.webp",
+    "media/crystal-glass-2/preview-7.webp",
+    "media/crystal-glass-2/preview-8.webp"
+   ],
+   "zip": "modules/crystal-glass-2/crystal-glass-2-5-7.zip",
+   "size": 286761,
+   "updated": 1795418453208,
+   "versions": 1,
+   "origin": {
+    "post": "1572060423400980641",
+    "title": "BitGlass",
+    "file": "BitGlass_-_ver_5.7.zip"
+   }
+  },
+  {
+   "id": "1573682060886020197",
+   "slug": "yeno-orbit-dpi-fix",
+   "name": "Yeno’s Orbit DPI fix",
+   "moduleId": "yeno-orbit-dpi-fix",
+   "version": "1.10.20",
+   "author": "Yeno",
+   "description": "DPI fix edition for tall phones: the whole player is drawn 12% larger and the sky is stretched so it reaches the top and bottom edges of the screen. Your music in orbit. A circular cover ringed by a visualizer that glows brighter as the song plays, a progress arc with a glowing moon, a twinkling starfield, a live seek bar and controls on frosted glass. v1.3: make it yours - 6 colour themes, 4 visualizer rings, sky, seek bar, controls, title and lyrics styles, spinning cover, song change animations, background variants, plus the queue bar and audio format badge. New: four more space backgrounds - pulsar, eclipse, solar system and constellations - each in its own corner of the sky, on top of the galaxy, black hole, deep nebula and aurora. Tap the artist name or the song title to open their page. Top and bottom padding sliders fit the player to any screen.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/yeno-orbit-dpi-fix/icon.webp",
+   "banner": "media/yeno-orbit-dpi-fix/banner.webp",
+   "previews": [
+    "media/yeno-orbit-dpi-fix/preview-1.webp",
+    "media/yeno-orbit-dpi-fix/preview-2.webp",
+    "media/yeno-orbit-dpi-fix/preview-3.webp",
+    "media/yeno-orbit-dpi-fix/preview-4.webp",
+    "media/yeno-orbit-dpi-fix/preview-5.webp",
+    "media/yeno-orbit-dpi-fix/preview-6.webp",
+    "media/yeno-orbit-dpi-fix/preview-7.webp",
+    "media/yeno-orbit-dpi-fix/preview-8.webp"
+   ],
+   "zip": "modules/yeno-orbit-dpi-fix/yeno-orbit-dpi-fix-1-10-20.zip",
+   "size": 597975,
+   "updated": 1795434686863,
+   "versions": 1,
+   "origin": {
+    "post": "1573682060886020196",
+    "title": "Orbit Music Player Module",
+    "file": "yenos-orbit-dpi-fix_v1_10_20.zip"
+   }
+  },
+  {
+   "id": "1573682060886020198",
+   "slug": "yeno-orbit-tablet-dpi-fix",
+   "name": "Yeno’s Orbit Tablet DPI fix",
+   "moduleId": "yeno-orbit-tablet-dpi-fix",
+   "version": "1.10.12",
+   "author": "Yeno",
+   "description": "Tablet DPI fix edition: the whole player is drawn larger and the sky is stretched so it reaches the top and bottom edges of the screen, in landscape and portrait. Your music in orbit. A circular cover ringed by a visualizer that glows brighter as the song plays, a progress arc with a glowing moon, a twinkling starfield, a live seek bar and controls on frosted glass. v1.3: make it yours - 6 colour themes, 4 visualizer rings, sky, seek bar, controls, title and lyrics styles, spinning cover, song change animations, background variants, plus the queue bar and audio format badge. New: four more space backgrounds - pulsar, eclipse, solar system and constellations - each in its own corner of the sky, on top of the galaxy, black hole, deep nebula and aurora. Tap the artist name or the song title to open their page. Top and bottom padding sliders fit the player to any screen. Tablet edition: everything enlarged to fill a tablet screen, and the volume bar sits clear of the play button.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/yeno-orbit-tablet-dpi-fix/icon.webp",
+   "banner": "media/yeno-orbit-tablet-dpi-fix/banner.webp",
+   "previews": [
+    "media/yeno-orbit-tablet-dpi-fix/preview-1.webp",
+    "media/yeno-orbit-tablet-dpi-fix/preview-2.webp",
+    "media/yeno-orbit-tablet-dpi-fix/preview-3.webp",
+    "media/yeno-orbit-tablet-dpi-fix/preview-4.webp",
+    "media/yeno-orbit-tablet-dpi-fix/preview-5.webp",
+    "media/yeno-orbit-tablet-dpi-fix/preview-6.webp",
+    "media/yeno-orbit-tablet-dpi-fix/preview-7.webp",
+    "media/yeno-orbit-tablet-dpi-fix/preview-8.webp"
+   ],
+   "zip": "modules/yeno-orbit-tablet-dpi-fix/yeno-orbit-tablet-dpi-fix-1-10-12.zip",
+   "size": 598043,
+   "updated": 1795445213084,
+   "versions": 1,
+   "origin": {
+    "post": "1573682060886020196",
+    "title": "Orbit Music Player Module",
+    "file": "yenos-orbit-tablet-dpi-fix_v1_10_12.zip"
+   }
+  },
+  {
+   "id": "1571733439726493716",
+   "slug": "edge-player",
+   "name": "Edge Player",
+   "moduleId": "edge-player",
+   "version": "0.8.1",
+   "author": "MJ",
+   "description": "Full-bleed cover player with live artwork and a video button: vertical seek bar, glowing play button, format pill, landscape layout.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/edge-player/icon.webp",
+   "banner": "media/edge-player/banner.webp",
+   "previews": [
+    "media/edge-player/preview-1.webp",
+    "media/edge-player/preview-2.webp",
+    "media/edge-player/preview-3.webp",
+    "media/edge-player/preview-4.webp",
+    "media/edge-player/preview-5.webp",
+    "media/edge-player/preview-6.webp",
+    "media/edge-player/preview-7.webp",
+    "media/edge-player/preview-8.webp"
+   ],
+   "zip": "modules/edge-player/edge-player-0-8-1.zip",
+   "size": 858182,
+   "updated": 1795452330485,
+   "versions": 1,
+   "origin": {
+    "post": "1571733439726493716",
+    "title": "Edge player module",
+    "file": "edge-player_1.zip"
+   }
+  },
+  {
+   "id": "1574260393537175722",
+   "slug": "freestyle-glass",
+   "name": "Freestyle Glass",
+   "moduleId": "freestyle-glass",
+   "version": "1.18",
+   "author": "yzerr",
+   "description": "A Freestyle / Xbox 360 dashboard look with liquid glass: orange sky with ribbons, Xbox 360 game cases for the playing and next songs, a blade-style header, glossy gel buttons and glass bars",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/freestyle-glass/icon.webp",
+   "banner": "media/freestyle-glass/banner.webp",
+   "previews": [
+    "media/freestyle-glass/preview-1.webp",
+    "media/freestyle-glass/preview-2.webp"
+   ],
+   "zip": "modules/freestyle-glass/freestyle-glass-1-18.zip",
+   "size": 149656,
+   "updated": 1795454503622,
+   "versions": 1,
+   "origin": {
+    "post": "1574260393537175722",
+    "title": "Freestyle",
+    "file": "xbox360-v1_18.zip"
+   }
+  },
+  {
+   "id": "1574597784336732220",
+   "slug": "aero-glass",
+   "name": "Aero Glass",
+   "moduleId": "aero-glass",
+   "version": "2.7",
+   "author": "Community",
+   "description": "Windows Vista Aero glass everywhere: glossy orbs, WMP 11 style controls, flowing visualizer, glass strength picker",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/aero-glass/icon.webp",
+   "banner": "media/aero-glass/banner.webp",
+   "previews": [
+    "media/aero-glass/preview-1.webp"
+   ],
+   "zip": "modules/aero-glass/aero-glass-2-7.zip",
+   "size": 1354574,
+   "updated": 1795483796351,
+   "versions": 1,
+   "origin": {
+    "post": "1574597784336732220",
+    "title": "Aero Glass",
+    "file": "aero-glass_v2_7.zip"
+   }
+  },
+  {
+   "id": "1574773199609004032",
+   "slug": "mochy-terminal-vintage-plus",
+   "name": "Terminal Vintage+",
+   "moduleId": "mochy-terminal-vintage-plus",
+   "version": "1.0.3",
+   "author": "Serpent (original: Adi)",
+   "description": "Terminal Vintage 1.2 plus album-art colours, progress styles, text sizes, queue button, top-bar options, 13 visualizers and 16 themes.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Retro & terminal"
+   ],
+   "icon": "media/mochy-terminal-vintage-plus/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/mochy-terminal-vintage-plus/preview-1.webp"
+   ],
+   "zip": "modules/mochy-terminal-vintage-plus/mochy-terminal-vintage-plus-1-0-3.zip",
+   "size": 3125883,
+   "updated": 1795525689871,
+   "versions": 1,
+   "origin": {
+    "post": "1574773199609004032",
+    "title": "Terminal Velocity Plus",
+    "file": "terminal-vintage-plus-1.0.3.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1574745718319747203",
+   "slug": "web-red-auto-v6-lite",
+   "name": "Web Red (Lite, Android 8+)",
+   "moduleId": "web-red-auto-v6-lite",
+   "version": "6.3-lite",
+   "author": "queasoh",
+   "description": "No-shader version for Android 12 and below. Paper sleeve, 3D shattering vinyl with web cartridge, peeking & seated Spider-Man, 2 palettes",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/web-red-auto-v6-lite/icon.webp",
+   "banner": "media/web-red-auto-v6-lite/banner.webp",
+   "previews": [
+    "media/web-red-auto-v6-lite/preview-1.webp",
+    "media/web-red-auto-v6-lite/preview-2.webp",
+    "media/web-red-auto-v6-lite/preview-3.webp"
+   ],
+   "zip": "modules/web-red-auto-v6-lite/web-red-auto-v6-lite-6-3-lite.zip",
+   "size": 3583671,
+   "updated": 1795526886618,
+   "versions": 1,
+   "origin": {
+    "post": "1574745718319747203",
+    "title": "Spiderman Player",
+    "file": "web-red-lite_v6.3.zip"
+   }
+  },
+  {
+   "id": "1574745718319747204",
+   "slug": "web-red-auto-v6",
+   "name": "Web Red (auto rotate)",
+   "moduleId": "web-red-auto-v6",
+   "version": "6.2",
+   "author": "queasoh",
+   "description": "Paper sleeve, 3D shattering vinyl with web cartridge, peeking & seated Spider-Man, swinging Spider-Man background, web seekbar, 2 palettes",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/web-red-auto-v6/icon.webp",
+   "banner": "media/web-red-auto-v6/banner.webp",
+   "previews": [
+    "media/web-red-auto-v6/preview-1.webp",
+    "media/web-red-auto-v6/preview-2.webp",
+    "media/web-red-auto-v6/preview-3.webp"
+   ],
+   "zip": "modules/web-red-auto-v6/web-red-auto-v6-6-2.zip",
+   "size": 3934096,
+   "updated": 1795527365785,
+   "versions": 1,
+   "origin": {
+    "post": "1574745718319747203",
+    "title": "Spiderman Player",
+    "file": "web-red-auto_mochyymodule_v6.2.zip"
+   }
+  },
+  {
+   "id": "1574867116455100496",
+   "slug": "mochy-cinema-ambient",
+   "name": "Cinema Ambient",
+   "moduleId": "mochy-cinema-ambient",
+   "version": "12.1",
+   "author": "RYD",
+   "description": "Premium floating glass layout with highly visible Apple Music-style spring animations.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/mochy-cinema-ambient/icon.webp",
+   "banner": "media/mochy-cinema-ambient/banner.webp",
+   "previews": [
+    "media/mochy-cinema-ambient/preview-1.webp",
+    "media/mochy-cinema-ambient/preview-2.webp",
+    "media/mochy-cinema-ambient/preview-3.webp",
+    "media/mochy-cinema-ambient/preview-4.webp"
+   ],
+   "zip": "modules/mochy-cinema-ambient/mochy-cinema-ambient-12-1.zip",
+   "size": 90089,
+   "updated": 1795547980179,
+   "versions": 1,
+   "origin": {
+    "post": "1574867116455100496",
+    "title": "Cinema ambient (snow drop)",
+    "file": "snowRYD.zip"
+   }
+  },
+  {
+   "id": "1575026606391562250",
+   "slug": "tape-deck-v1",
+   "name": "Tape Deck",
+   "moduleId": "tape-deck-v1",
+   "version": "1.0",
+   "author": "Sandipeyy",
+   "description": "Retro cassette walkman: spinning reels, VU needle that swings with the bass, tape seekbar, deck keys, lyrics on paper",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Cassette & tape",
+    "Retro & terminal"
+   ],
+   "icon": "media/tape-deck-v1/icon.webp",
+   "banner": "media/tape-deck-v1/banner.webp",
+   "previews": [
+    "media/tape-deck-v1/preview-1.webp"
+   ],
+   "zip": "modules/tape-deck-v1/tape-deck-v1-1-0.zip",
+   "size": 696087,
+   "updated": 1795586005543,
+   "versions": 1,
+   "origin": {
+    "post": "1575026606391562250",
+    "title": "TAPE DECK",
+    "file": "tape-deck.zip"
+   }
+  },
+  {
+   "id": "1572753661086539810",
+   "slug": "vinyl-wave-player-flow",
+   "name": "Vinyl Wave Player Flow",
+   "moduleId": "vinyl-wave-player-flow",
+   "version": "1.9.52",
+   "author": "sahara",
+   "description": "Trình phát sáng/tối với ảnh bìa bo góc, đĩa than xoay, thanh bên mảnh và đường seek lượn sóng. Studio tùy biến (hàng mảnh ghép trong menu): xem trước trực tiếp, 9 bộ cài sẵn, kiểu nền Video bài hát/Sóng biển/Mưa/Tuyết rơi/Vụ nổ/Sao băng (hoặc tắt), lớp phủ và màu phủ nền, màu tên bài, nghệ sĩ, lời bài hát, màu đĩa than, màu rãnh, cỡ trình phát và cỡ lời. Tự động theo bìa: màu nền đổi theo từng bìa nhạc. Hiệu ứng theo bass, nốt nhạc bay, chế độ tĩnh, ẩn đĩa than, nút tim/shuffle/repeat có hiệu ứng. | Light and dark player with a rounded cover, spinning vinyl, a slim side rail and a wavy seek line. A Studio page (the puzzle-piece row in the menu) with a live preview, 9 presets, background styles Song video/Ocean waves/Rain/Snow/Explosion/Meteors (or off), background veil and tint, colours for title, artist, lyrics, vinyl and grooves, plus player and lyric size. Auto cover makes colours and background style follow each cover. Bass-reactive effects, floating notes, calm mode, hidden vinyl and animated heart, shuffle and repeat buttons. | Thanh tab dạng viên kính mờ với vạch sóng chạy dưới tab đang chọn. / Frosted capsule tab bar with a drifting wave line under the active tab. | Thanh mini player kính mờ cùng tông. / Matching frosted mini player.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Vinyl & discs"
+   ],
+   "icon": "media/vinyl-wave-player-flow/icon.webp",
+   "banner": "media/vinyl-wave-player-flow/banner.webp",
+   "previews": [
+    "media/vinyl-wave-player-flow/preview-1.webp",
+    "media/vinyl-wave-player-flow/preview-2.webp",
+    "media/vinyl-wave-player-flow/preview-3.webp",
+    "media/vinyl-wave-player-flow/preview-4.webp",
+    "media/vinyl-wave-player-flow/preview-5.webp",
+    "media/vinyl-wave-player-flow/preview-6.webp",
+    "media/vinyl-wave-player-flow/preview-7.webp",
+    "media/vinyl-wave-player-flow/preview-8.webp"
+   ],
+   "zip": "modules/vinyl-wave-player-flow/vinyl-wave-player-flow-1-9-52.zip",
+   "size": 414598,
+   "updated": 1795589133029,
+   "versions": 1,
+   "origin": {
+    "post": "1572753661086539807",
+    "title": "Vinyl wave",
+    "file": "vinyl-wave-player-flow-v1_9_52_11.zip"
+   }
+  },
+  {
+   "id": "1575119313046736936",
+   "slug": "aesthetic-now-playing",
+   "name": "Pane",
+   "moduleId": "aesthetic-now-playing",
+   "version": "1.0",
+   "author": "Adi",
+   "description": "Full-bleed album art behind a pane of frosted glass, set in Geist.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/aesthetic-now-playing/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/aesthetic-now-playing/preview-1.webp"
+   ],
+   "zip": "modules/aesthetic-now-playing/aesthetic-now-playing-1-0.zip",
+   "size": 781772,
+   "updated": 1795608108532,
+   "versions": 1,
+   "origin": {
+    "post": "1575119313046736936",
+    "title": "Pane",
+    "file": "pane-1.0.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1575440951919509577",
+   "slug": "pixelquest",
+   "name": "PixelQuest",
+   "moduleId": "pixelquest",
+   "version": "2.8",
+   "author": "queasoh",
+   "description": "Warm 8-bit player: album art in a pixel game cartridge, a spinning pixel vinyl with a swinging tonearm, 8 warm palettes, and a side-by-side layout for landscape, tablets and big screens.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Retro & terminal"
+   ],
+   "icon": "media/pixelquest/icon.webp",
+   "banner": "media/pixelquest/banner.webp",
+   "previews": [
+    "media/pixelquest/preview-1.webp",
+    "media/pixelquest/preview-2.webp",
+    "media/pixelquest/preview-3.webp",
+    "media/pixelquest/preview-4.webp",
+    "media/pixelquest/preview-5.webp",
+    "media/pixelquest/preview-6.webp",
+    "media/pixelquest/preview-7.webp"
+   ],
+   "zip": "modules/pixelquest/pixelquest-2-8.zip",
+   "size": 426822,
+   "updated": 1795691050424,
+   "versions": 1,
+   "origin": {
+    "post": "1575440951919509577",
+    "title": "PixelQuest-retro player",
+    "file": "pixelquest_mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1573690891196047422",
+   "slug": "apple-music-player",
+   "name": "Apple Music",
+   "moduleId": "apple-music-player",
+   "version": "5.58",
+   "author": "Community",
+   "description": "Apple Music-style player with custom Lyrics and Queue pages",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/apple-music-player/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/apple-music-player/preview-1.webp",
+    "media/apple-music-player/preview-2.webp",
+    "media/apple-music-player/preview-3.webp",
+    "media/apple-music-player/preview-4.webp",
+    "media/apple-music-player/preview-5.webp",
+    "media/apple-music-player/preview-6.webp",
+    "media/apple-music-player/preview-7.webp",
+    "media/apple-music-player/preview-8.webp"
+   ],
+   "zip": "modules/apple-music-player/apple-music-player-5-58.zip",
+   "size": 112599,
+   "updated": 1795778374351,
+   "versions": 1,
+   "origin": {
+    "post": "1573690891196047422",
+    "title": "Apple Music",
+    "file": "AppleMusic_5_58.zip"
+   }
+  },
+  {
+   "id": "1576370883574890516",
+   "slug": "hamara",
+   "name": "Hämärä",
+   "moduleId": "hamara",
+   "version": "3.8",
+   "author": "Cris",
+   "description": "A warm, grainy player lit like the last hour of daylight. Hämärä is Finnish for half-light.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/hamara/icon.webp",
+   "banner": "media/hamara/banner.webp",
+   "previews": [
+    "media/hamara/preview-1.webp",
+    "media/hamara/preview-2.webp",
+    "media/hamara/preview-3.webp",
+    "media/hamara/preview-4.webp",
+    "media/hamara/preview-5.webp"
+   ],
+   "zip": "modules/hamara/hamara-3-8.zip",
+   "size": 2017312,
+   "updated": 1795906506199,
+   "versions": 1,
+   "origin": {
+    "post": "1576370883574890516",
+    "title": "Hämärä",
+    "file": "hamara.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1576467804289245244",
+   "slug": "unit09",
+   "name": "Unit 09",
+   "moduleId": "unit09",
+   "version": "1.4",
+   "author": "Cris",
+   "description": "The player as a piece of hardware: a slate chassis, an LCD-style screen, a click wheel, and keys that stay down while they're on.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/unit09/icon.webp",
+   "banner": "media/unit09/banner.webp",
+   "previews": [
+    "media/unit09/preview-1.webp",
+    "media/unit09/preview-2.webp",
+    "media/unit09/preview-3.webp"
+   ],
+   "zip": "modules/unit09/unit09-1-4.zip",
+   "size": 2348420,
+   "updated": 1795929613898,
+   "versions": 1,
+   "origin": {
+    "post": "1576467804289245244",
+    "title": "Unit 09",
+    "file": "unit09.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1573928756387774616",
+   "slug": "sn-float-background-haze",
+   "name": "Sn-Haze",
+   "moduleId": "Sn-Float-Background-Haze",
+   "version": "1.80",
+   "author": "Azaraeth(Solora-N)",
+   "description": "Minimal music player inspired by spotify clean and calm no over kill features just balance and clean.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/sn-float-background-haze/icon.webp",
+   "banner": "media/sn-float-background-haze/banner.webp",
+   "previews": [
+    "media/sn-float-background-haze/preview-1.webp",
+    "media/sn-float-background-haze/preview-2.webp",
+    "media/sn-float-background-haze/preview-3.webp",
+    "media/sn-float-background-haze/preview-4.webp",
+    "media/sn-float-background-haze/preview-5.webp",
+    "media/sn-float-background-haze/preview-6.webp",
+    "media/sn-float-background-haze/preview-7.webp",
+    "media/sn-float-background-haze/preview-8.webp"
+   ],
+   "zip": "modules/sn-float-background-haze/sn-float-background-haze-1-80.zip",
+   "size": 303317,
+   "updated": 1795939242199,
+   "versions": 1,
+   "origin": {
+    "post": "1573928756387774615",
+    "title": "Sn-Haze",
+    "file": "Sn-Haze.zip"
+   }
+  },
+  {
+   "id": "1574609808303198293",
+   "slug": "miku-glass",
+   "name": "Lumen Glass",
+   "moduleId": "miku-glass",
+   "version": "1.5",
+   "author": "kszkov",
+   "description": "A frosted glass player: auto colors from the album, white, green screen, or your own RGB color.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games"
+   ],
+   "icon": "media/miku-glass/icon.webp",
+   "banner": "media/miku-glass/banner.webp",
+   "previews": [
+    "media/miku-glass/preview-1.webp",
+    "media/miku-glass/preview-2.webp"
+   ],
+   "zip": "modules/miku-glass/miku-glass-1-5.zip",
+   "size": 330984,
+   "updated": 1795949141730,
+   "versions": 1,
+   "origin": {
+    "post": "1574609808303198293",
+    "title": "Lumen Player",
+    "file": "Lumen_Glass_v1_5.zip"
+   }
+  },
+  {
+   "id": "1576553236746207313",
+   "slug": "craftbeat",
+   "name": "CraftBeat",
+   "moduleId": "craftbeat",
+   "version": "12.6",
+   "author": "queasoh",
+   "description": "Minecraft player: cinematic biome scenes with animated pixel scenery, pixel-rounded panels and XP seek bar, light refractive liquid glass, Spicy, Beautiful and Lyrics Plus style lyrics",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Retro & terminal"
+   ],
+   "icon": "media/craftbeat/icon.webp",
+   "banner": "media/craftbeat/banner.webp",
+   "previews": [
+    "media/craftbeat/preview-1.webp",
+    "media/craftbeat/preview-2.webp",
+    "media/craftbeat/preview-3.webp",
+    "media/craftbeat/preview-4.webp",
+    "media/craftbeat/preview-5.webp",
+    "media/craftbeat/preview-6.webp"
+   ],
+   "zip": "modules/craftbeat/craftbeat-12-6.zip",
+   "size": 1475565,
+   "updated": 1795949982583,
+   "versions": 1,
+   "origin": {
+    "post": "1576553236746207313",
+    "title": "Craftbeat (with spicetify extension lyrics)",
+    "file": "minecraft-playerwith-spicetify-lyrics.zip"
+   }
+  },
+  {
+   "id": "1576582070061375578",
+   "slug": "doodle-pop",
+   "name": "Doodle Pop",
+   "moduleId": "doodle-pop",
+   "version": "1.0.1",
+   "author": "Community",
+   "description": "Cartoon stickers, chunky outlines and a tidy lyrics card",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/doodle-pop/icon.webp",
+   "banner": "media/doodle-pop/banner.webp",
+   "previews": [
+    "media/doodle-pop/preview-1.webp",
+    "media/doodle-pop/preview-2.webp",
+    "media/doodle-pop/preview-3.webp"
+   ],
+   "zip": "modules/doodle-pop/doodle-pop-1-0-1.zip",
+   "size": 312955,
+   "updated": 1795956856981,
+   "versions": 1,
+   "origin": {
+    "post": "1576582070061375578",
+    "title": "A simple Doodle player, if anyone's interested, hehe",
+    "file": "doodle-pop.mochyymodule_1.zip"
+   }
+  },
+  {
+   "id": "1576582070061375579",
+   "slug": "doodle-pop-party",
+   "name": "Doodle Pop: Party",
+   "moduleId": "doodle-pop-party",
+   "version": "1.0.0",
+   "author": "Community",
+   "description": "Cartoon stickers, a sleepy mascot, a spinning record and a lot of confetti",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/doodle-pop-party/icon.webp",
+   "banner": "media/doodle-pop-party/banner.webp",
+   "previews": [
+    "media/doodle-pop-party/preview-1.webp",
+    "media/doodle-pop-party/preview-2.webp",
+    "media/doodle-pop-party/preview-3.webp"
+   ],
+   "zip": "modules/doodle-pop-party/doodle-pop-party-1-0-0.zip",
+   "size": 701809,
+   "updated": 1795974652043,
+   "versions": 1,
+   "origin": {
+    "post": "1576582070061375578",
+    "title": "A simple Doodle player, if anyone's interested, hehe",
+    "file": "doodle-pop-party.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1576333089393610782",
+   "slug": "mochy-expressive",
+   "name": "Expressive",
+   "moduleId": "mochy-expressive",
+   "version": "2.2",
+   "author": "Community",
+   "description": "Material 3 Expressive: adaptive color, wavy sliders and animated cover",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/mochy-expressive/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/mochy-expressive/preview-1.webp",
+    "media/mochy-expressive/preview-2.webp",
+    "media/mochy-expressive/preview-3.webp",
+    "media/mochy-expressive/preview-4.webp"
+   ],
+   "zip": "modules/mochy-expressive/mochy-expressive-2-2.zip",
+   "size": 30028,
+   "updated": 1795990068653,
+   "versions": 1,
+   "origin": {
+    "post": "1576333089393610782",
+    "title": "Material 3 Expressive",
+    "file": "mochy-expressive-v2.2.zip"
+   }
+  },
+  {
+   "id": "1576615128076525791",
+   "slug": "gura-deep-tide",
+   "name": "Gura Deep Tide",
+   "moduleId": "gura-deep-tide",
+   "version": "1.9.23",
+   "author": "hn_.09",
+   "description": "Frosted submarine porthole player: a round cover inside a window frame, glowing neon lyrics, and a wavy seek line where a shark fin rides along with the song. 3 depths (Surface, Twilight, Abyss) that change the background, light rays and glass, plus 6 presets (Surface, Twilight, Abyss, Neon Reef, Golden Hour, Orchid Deep). 6 accent colours (Ocean Blue, Coral, Periwinkle, Aqua, Sunset Gold, Orchid) and 12 neon lyric colours. 4 lyric fonts: Outfit, Fira Sans, Crimson Italic and Anton. Depth-themed cover frame: life buoy, swim goggles or diving helmet. Bass-reactive sonar rings and glow around the cover. Ambient effects: rising bubbles, drifting starfish, twinkling plankton and swaying sunbeams. Sea creatures: jellyfish and fish schools at Twilight; jellyfish, sharks, a manta ray and a glowing anglerfish in the Abyss. Options: calm mode (no bass pulse), cover effects toggle for a lighter UI, and player size from 0.85x to 1.15x. Player interface: frosted 3-column grid menu (sleep timer, audio output, playback speed, equalizer, queue, floating lyrics, Ocean Controls, edit player), ocean-style floating lyrics skin, glass tab bar with glow indicator and animations, shader-based mini player showing title, artist and the current lyric line, custom native sheet styling, and an Ocean Control Center sheet with quick buttons for equalizer, output, queue, lyrics, like, shuffle, repeat and close.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/gura-deep-tide/icon.webp",
+   "banner": "media/gura-deep-tide/banner.webp",
+   "previews": [
+    "media/gura-deep-tide/preview-1.webp",
+    "media/gura-deep-tide/preview-2.webp",
+    "media/gura-deep-tide/preview-3.webp",
+    "media/gura-deep-tide/preview-4.webp",
+    "media/gura-deep-tide/preview-5.webp",
+    "media/gura-deep-tide/preview-6.webp",
+    "media/gura-deep-tide/preview-7.webp",
+    "media/gura-deep-tide/preview-8.webp"
+   ],
+   "zip": "modules/gura-deep-tide/gura-deep-tide-1-9-23.zip",
+   "size": 2263019,
+   "updated": 1796021427117,
+   "versions": 1,
+   "origin": {
+    "post": "1576615128076525791",
+    "title": "theme gura deep tide",
+    "file": "Gura_Deep_Tide_v2.zip"
+   }
+  },
+  {
+   "id": "1576201868793872394",
+   "slug": "bocchi-theme",
+   "name": "Bocchi on Mochy",
+   "moduleId": "bocchi-theme",
+   "version": "1.3",
+   "author": "ka1rw",
+   "description": "Pink Boci for the whole app: player, background, font and accent",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/bocchi-theme/icon.webp",
+   "banner": "media/bocchi-theme/banner.webp",
+   "previews": [
+    "media/bocchi-theme/preview-1.webp",
+    "media/bocchi-theme/preview-2.webp",
+    "media/bocchi-theme/preview-3.webp",
+    "media/bocchi-theme/preview-4.webp",
+    "media/bocchi-theme/preview-5.webp",
+    "media/bocchi-theme/preview-6.webp",
+    "media/bocchi-theme/preview-7.webp",
+    "media/bocchi-theme/preview-8.webp"
+   ],
+   "zip": "modules/bocchi-theme/bocchi-theme-1-3.zip",
+   "size": 1168795,
+   "updated": 1796045178570,
+   "versions": 1,
+   "origin": {
+    "post": "1576201868793872394",
+    "title": "Bocchi The Rock theme",
+    "file": "bocchi-theme-mochyymodule_5.zip"
+   }
+  },
+  {
+   "id": "1574047132648869968",
+   "slug": "mochy-terminal-vintage",
+   "name": "Terminal Vintage",
+   "moduleId": "mochy-terminal-vintage",
+   "version": "1.9",
+   "author": "Adi",
+   "description": "A modern terminal-inspired music player look for Mochy, with a clean TUI layout, top bar integrated into header, menu trigger on MOCHY_TERMINAL, customizable themes, toggleable animated cover with configurable tap actions, interactive metadata, synced lyrics, visualizers and queue details.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Retro & terminal",
+    "Minimal"
+   ],
+   "icon": "media/mochy-terminal-vintage/icon.webp",
+   "banner": "media/mochy-terminal-vintage/banner.webp",
+   "previews": [
+    "media/mochy-terminal-vintage/preview-1.webp",
+    "media/mochy-terminal-vintage/preview-2.webp",
+    "media/mochy-terminal-vintage/preview-3.webp",
+    "media/mochy-terminal-vintage/preview-4.webp",
+    "media/mochy-terminal-vintage/preview-5.webp",
+    "media/mochy-terminal-vintage/preview-6.webp",
+    "media/mochy-terminal-vintage/preview-7.webp",
+    "media/mochy-terminal-vintage/preview-8.webp"
+   ],
+   "zip": "modules/mochy-terminal-vintage/mochy-terminal-vintage-1-9.zip",
+   "size": 3566651,
+   "updated": 1796061636763,
+   "versions": 2,
+   "origin": {
+    "post": "1574047132648869968",
+    "title": "Terminal Velocity",
+    "file": "terminal-velocity-v2.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1573928756387774617",
+   "slug": "sn-haze-clean",
+   "name": "Sn-Haze",
+   "moduleId": "Sn-Haze-Clean",
+   "version": "1.84",
+   "author": "Azaraeth(Solora-N)",
+   "description": "Minimal music player inspired by spotify clean and calm no over kill features just balance and clean.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/sn-haze-clean/icon.webp",
+   "banner": "media/sn-haze-clean/banner.webp",
+   "previews": [
+    "media/sn-haze-clean/preview-1.webp",
+    "media/sn-haze-clean/preview-2.webp",
+    "media/sn-haze-clean/preview-3.webp",
+    "media/sn-haze-clean/preview-4.webp",
+    "media/sn-haze-clean/preview-5.webp",
+    "media/sn-haze-clean/preview-6.webp",
+    "media/sn-haze-clean/preview-7.webp",
+    "media/sn-haze-clean/preview-8.webp"
+   ],
+   "zip": "modules/sn-haze-clean/sn-haze-clean-1-84.zip",
+   "size": 303499,
+   "updated": 1796101893270,
+   "versions": 1,
+   "origin": {
+    "post": "1573928756387774615",
+    "title": "Sn-Haze",
+    "file": "Sn-Haze.zip"
+   }
+  },
+  {
+   "id": "1573682060886020199",
+   "slug": "yeno-orbit-lite",
+   "name": "Yeno’s Orbit",
+   "moduleId": "yeno-orbit-lite",
+   "version": "1.11.8",
+   "author": "Yeno",
+   "description": "Your music in orbit. A circular cover ringed by a visualizer that glows brighter as the song plays, a progress arc with a glowing moon, a twinkling starfield, a live seek bar and controls on frosted glass. v1.3: make it yours - 6 colour themes, 4 visualizer rings, sky, seek bar, controls, title and lyrics styles, spinning cover, song change animations, background variants, plus the queue bar and audio format badge. New: four more space backgrounds - pulsar, eclipse, solar system and constellations - each in its own corner of the sky, on top of the galaxy, black hole, deep nebula and aurora. Tap the artist name or the song title to open their page. DPI fix slider: makes the whole player bigger so it fills tall and large screens (1.0x = original size, 1.5x = largest), in portrait and landscape. Update (cover no longer dims when lyrics are off): Spinning cover is now a speed menu (Very slow to Fast), Lyrics style has an Off choice that keeps lyrics off the album cover, and the unused 'Lyric line under the title' option is gone. In the Solar system sky the sun is small and sits at the left of the sky with the planets circling it. The planets are now round and lit by the sun, with fading orbit trails, banded Jupiter, a ringed Saturn and a softer sun glow. v1.11.1: three new seek bars (Glow line, Comet, Ticks) in the Seek bar menu and a Liquid glass toggle for the controls and queue / lyrics bar (off by default).",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/yeno-orbit-lite/icon.webp",
+   "banner": "media/yeno-orbit-lite/banner.webp",
+   "previews": [
+    "media/yeno-orbit-lite/preview-1.webp",
+    "media/yeno-orbit-lite/preview-2.webp",
+    "media/yeno-orbit-lite/preview-3.webp",
+    "media/yeno-orbit-lite/preview-4.webp",
+    "media/yeno-orbit-lite/preview-5.webp",
+    "media/yeno-orbit-lite/preview-6.webp",
+    "media/yeno-orbit-lite/preview-7.webp",
+    "media/yeno-orbit-lite/preview-8.webp"
+   ],
+   "zip": "modules/yeno-orbit-lite/yeno-orbit-lite-1-11-8.zip",
+   "size": 686228,
+   "updated": 1796113900561,
+   "versions": 1,
+   "origin": {
+    "post": "1573682060886020196",
+    "title": "Orbit Music Player Module",
+    "file": "yenos-orbit_v1_11_8.zip"
+   }
+  },
+  {
+   "id": "1573682060886020200",
+   "slug": "yeno-orbit-low-end",
+   "name": "Yeno’s Orbit Lite",
+   "moduleId": "yeno-orbit-low-end",
+   "version": "1.7.7",
+   "author": "Yeno",
+   "description": "Lite version for low-end devices, still in space. A pre-rendered milky way and starfield with a soft twinkle sit behind the player (drawn from pictures, so almost free for the GPU). The same circular cover, visualizer ring, progress moon, glass controls, colour themes, text, lyrics and padding options, but without the live nebula, galaxy and black hole shaders, shooting stars, cover rim, wave seek bar, glowing play-button and equalizer-icon shaders, and without blur in the animations. Pick No stars in the background variants for the lightest look. v+: DPI fix slider (1.0x = original size, up to 1.5x) so the player fills tall and large screens, and a New background variants: Sky dimmed 25/50/75% (background only, ring and cover stay bright) and Plain black (no sky). Slimmer package. Update (cover no longer dims when lyrics are off): Spinning cover is now a speed menu (Very slow to Fast), Lyrics style has an Off choice that keeps lyrics off the album cover, and the unused 'Lyric line under the title' option is gone. v1.7.0: three new seek bars (Glow line, Comet, Ticks) in the Seek bar menu and a Liquid glass toggle for the controls and queue / lyrics bar. Both toggles are off by default.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/yeno-orbit-low-end/icon.webp",
+   "banner": "media/yeno-orbit-low-end/banner.webp",
+   "previews": [
+    "media/yeno-orbit-low-end/preview-1.webp",
+    "media/yeno-orbit-low-end/preview-2.webp",
+    "media/yeno-orbit-low-end/preview-3.webp",
+    "media/yeno-orbit-low-end/preview-4.webp",
+    "media/yeno-orbit-low-end/preview-5.webp",
+    "media/yeno-orbit-low-end/preview-6.webp",
+    "media/yeno-orbit-low-end/preview-7.webp",
+    "media/yeno-orbit-low-end/preview-8.webp"
+   ],
+   "zip": "modules/yeno-orbit-low-end/yeno-orbit-low-end-1-7-7.zip",
+   "size": 377214,
+   "updated": 1796113900561,
+   "versions": 1,
+   "origin": {
+    "post": "1573682060886020196",
+    "title": "Orbit Music Player Module",
+    "file": "yenos-orbit_lite_v1_7_7.zip"
+   }
+  },
+  {
+   "id": "1573682060886020201",
+   "slug": "yeno-orbit-tablet-32-low-end",
+   "name": "Yeno’s Orbit Tablet Support 3:2 Lite",
+   "moduleId": "yeno-orbit-tablet-32-low-end",
+   "version": "1.6.7",
+   "author": "Yeno",
+   "description": "Tablet edition for Tablet 3:2 screens. Lite version for low-end devices, still in space. A pre-rendered milky way and starfield with a soft twinkle sit behind the player (drawn from pictures, so almost free for the GPU). The same circular cover, visualizer ring, progress moon, glass controls, colour themes, text, lyrics and padding options, but without the live nebula, galaxy and black hole shaders, shooting stars, cover rim, wave seek bar, glowing play-button and equalizer-icon shaders, and without blur in the animations. Pick No stars in the background variants for the lightest look. v+: DPI fix slider (1.0x = original size, up to 1.5x) so the player fills tall and large screens, and a New background variants: Sky dimmed 25/50/75% (background only, ring and cover stay bright) and Plain black (no sky). Slimmer package. Update (cover no longer dims when lyrics are off): Spinning cover is now a speed menu (Very slow to Fast), Lyrics style has an Off choice that keeps lyrics off the album cover, and the unused 'Lyric line under the title' option is gone. v1.6.0: three new seek bars (Glow line, Comet, Ticks) in the Seek bar menu and a Liquid glass toggle for the controls and queue / lyrics bar. Both toggles are off by default.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/yeno-orbit-tablet-32-low-end/icon.webp",
+   "banner": "media/yeno-orbit-tablet-32-low-end/banner.webp",
+   "previews": [
+    "media/yeno-orbit-tablet-32-low-end/preview-1.webp",
+    "media/yeno-orbit-tablet-32-low-end/preview-2.webp",
+    "media/yeno-orbit-tablet-32-low-end/preview-3.webp",
+    "media/yeno-orbit-tablet-32-low-end/preview-4.webp",
+    "media/yeno-orbit-tablet-32-low-end/preview-5.webp",
+    "media/yeno-orbit-tablet-32-low-end/preview-6.webp",
+    "media/yeno-orbit-tablet-32-low-end/preview-7.webp",
+    "media/yeno-orbit-tablet-32-low-end/preview-8.webp"
+   ],
+   "zip": "modules/yeno-orbit-tablet-32-low-end/yeno-orbit-tablet-32-low-end-1-6-7.zip",
+   "size": 521789,
+   "updated": 1796113900561,
+   "versions": 1,
+   "origin": {
+    "post": "1573682060886020196",
+    "title": "Orbit Music Player Module",
+    "file": "yenos-orbit_tablet-support-32_lite_v1_6_7.zip"
+   }
+  },
+  {
+   "id": "1573682060886020202",
+   "slug": "yeno-orbit-tablet-official",
+   "name": "Yeno’s Orbit Tablet Official Version",
+   "moduleId": "yeno-orbit-tablet-official",
+   "version": "1.11.8",
+   "author": "Yeno",
+   "description": "Official tablet edition: the whole player is drawn larger and the sky is stretched so it reaches the top and bottom edges of the screen, in landscape and portrait. Your music in orbit. A circular cover ringed by a visualizer that glows brighter as the song plays, a progress arc with a glowing moon, a twinkling starfield, a live seek bar and controls on frosted glass. v1.3: make it yours - 6 colour themes, 4 visualizer rings, sky, seek bar, controls, title and lyrics styles, spinning cover, song change animations, background variants, plus the queue bar and audio format badge. New: four more space backgrounds - pulsar, eclipse, solar system and constellations - each in its own corner of the sky, on top of the galaxy, black hole, deep nebula and aurora. Tap the artist name or the song title to open their page. Top and bottom padding sliders fit the player to any screen. Tablet edition: everything enlarged to fill a tablet screen, and the volume bar sits clear of the play button. A DPI fix slider scales the whole player up further. Update (cover no longer dims when lyrics are off): Spinning cover is now a speed menu (Very slow to Fast), Lyrics style has an Off choice that keeps lyrics off the album cover, and the unused 'Lyric line under the title' option is gone. In the Solar system sky the sun is small and sits at the left of the sky with the planets circling it. The planets are now round and lit by the sun, with fading orbit trails, banded Jupiter, a ringed Saturn and a softer sun glow. v1.11.1: three new seek bars (Glow line, Comet, Ticks) in the Seek bar menu and a Liquid glass toggle for the controls and queue / lyrics bar (off by default).",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/yeno-orbit-tablet-official/icon.webp",
+   "banner": "media/yeno-orbit-tablet-official/banner.webp",
+   "previews": [
+    "media/yeno-orbit-tablet-official/preview-1.webp",
+    "media/yeno-orbit-tablet-official/preview-2.webp",
+    "media/yeno-orbit-tablet-official/preview-3.webp",
+    "media/yeno-orbit-tablet-official/preview-4.webp",
+    "media/yeno-orbit-tablet-official/preview-5.webp",
+    "media/yeno-orbit-tablet-official/preview-6.webp",
+    "media/yeno-orbit-tablet-official/preview-7.webp",
+    "media/yeno-orbit-tablet-official/preview-8.webp"
+   ],
+   "zip": "modules/yeno-orbit-tablet-official/yeno-orbit-tablet-official-1-11-8.zip",
+   "size": 606067,
+   "updated": 1796113900561,
+   "versions": 1,
+   "origin": {
+    "post": "1573682060886020196",
+    "title": "Orbit Music Player Module",
+    "file": "yenos-orbit-tablet-official_v1_11_8.zip"
+   }
+  },
+  {
+   "id": "1577299116013265006",
+   "slug": "snbground",
+   "name": "Sn-Bground",
+   "moduleId": "snbground",
+   "version": "1.10",
+   "author": "Azaraeth(Solora-N)",
+   "description": "A minimal mini player background theme for mochy that users can pair with Sn-Haze",
+   "kind": "other",
+   "tags": [
+    "Other",
+    "Minimal"
+   ],
+   "icon": "media/snbground/icon.webp",
+   "banner": "media/snbground/banner.webp",
+   "previews": [
+    "media/snbground/preview-1.webp",
+    "media/snbground/preview-2.webp"
+   ],
+   "zip": "modules/snbground/snbground-1-10.zip",
+   "size": 550717,
+   "updated": 1796127883763,
+   "versions": 1,
+   "origin": {
+    "post": "1577299116013265006",
+    "title": "Sn-Bground",
+    "file": "Sn-BGround.zip"
+   }
+  },
+  {
+   "id": "1573592465653366834",
+   "slug": "miku-player",
+   "name": "Miku",
+   "moduleId": "miku-player",
+   "version": "3.68",
+   "author": "Community",
+   "description": "Miku players: Miku, Miku Vinyl, Miku Home, Mivinyls, Miku v2 and Vi (pink record-shop look: cover, vinyl styles, cover plastic, animated cover, mini card and a shelf of spines). 3 lyric styles, 5 seek bars, many backgrounds.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Anime & games"
+   ],
+   "icon": "media/miku-player/icon.webp",
+   "banner": "media/miku-player/banner.webp",
+   "previews": [
+    "media/miku-player/preview-1.webp",
+    "media/miku-player/preview-2.webp",
+    "media/miku-player/preview-3.webp",
+    "media/miku-player/preview-4.webp",
+    "media/miku-player/preview-5.webp",
+    "media/miku-player/preview-6.webp",
+    "media/miku-player/preview-7.webp",
+    "media/miku-player/preview-8.webp"
+   ],
+   "zip": "modules/miku-player/miku-player-3-68.zip",
+   "size": 3728239,
+   "updated": 1796164783755,
+   "versions": 1,
+   "origin": {
+    "post": "1573592465653366834",
+    "title": "immersive vinyls",
+    "file": "mikuplayer-plinth-v3_68.mochyymodule_1.zip"
+   }
+  },
+  {
+   "id": "1576823249764089967",
+   "slug": "miku-collage",
+   "name": "Miku collage",
+   "moduleId": "miku-collage",
+   "version": "2.2",
+   "author": "flordelunazul",
+   "description": "A pop-art player in cyan, pink and navy. Features a taped polaroid cover that floats softly, an optional spinning vinyl, twinkling stars, a tappable lyrics card, a flowing wavy seek bar and an up-next queue ticket. Scales to any screen, with adjustable size and customizable details.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Cassette & tape",
+    "Anime & games"
+   ],
+   "icon": "media/miku-collage/icon.webp",
+   "banner": "media/miku-collage/banner.webp",
+   "previews": [
+    "media/miku-collage/preview-1.webp"
+   ],
+   "zip": "modules/miku-collage/miku-collage-2-2.zip",
+   "size": 2319735,
+   "updated": 1796172516577,
+   "versions": 1,
+   "origin": {
+    "post": "1576823249764089967",
+    "title": "Miku Collage",
+    "file": "miku-collage-mochyymodule_1.zip"
+   }
+  },
+  {
+   "id": "1577445288690589706",
+   "slug": "omedeto",
+   "name": "Eva Plug",
+   "moduleId": "omedeto",
+   "version": "1.1",
+   "author": "carron",
+   "description": "Made with free Claude featuring Angel licking ahh player",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/omedeto/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/omedeto/preview-1.webp",
+    "media/omedeto/preview-2.webp",
+    "media/omedeto/preview-3.webp",
+    "media/omedeto/preview-4.webp",
+    "media/omedeto/preview-5.webp",
+    "media/omedeto/preview-6.webp"
+   ],
+   "zip": "modules/omedeto/omedeto-1-1.zip",
+   "size": 351520,
+   "updated": 1796211482644,
+   "versions": 3,
+   "origin": {
+    "post": "1577445288690589706",
+    "title": "Eva Plug",
+    "file": "EvaPlug-v1_1.zip"
+   }
+  },
+  {
+   "id": "1577794448941781134",
+   "slug": "royal-flush-balatro",
+   "name": "Royal Flush",
+   "moduleId": "royal-flush-balatro",
+   "version": "1.6",
+   "author": "flordelunazul",
+   "description": "A Balatro-inspired player: pixel UI with chips and mult, jokers behind the cover, a Royal Flush that deals itself out as the song plays, and chunky UNDO / PLAY HAND / DISCARD keys. Four suit styles: Hearts, Spades, Diamonds and Clubs. Press and hold the player to switch.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Anime & games",
+    "Retro & terminal"
+   ],
+   "icon": "media/royal-flush-balatro/icon.webp",
+   "banner": "media/royal-flush-balatro/banner.webp",
+   "previews": [
+    "media/royal-flush-balatro/preview-1.webp",
+    "media/royal-flush-balatro/preview-2.webp",
+    "media/royal-flush-balatro/preview-3.webp",
+    "media/royal-flush-balatro/preview-4.webp",
+    "media/royal-flush-balatro/preview-5.webp"
+   ],
+   "zip": "modules/royal-flush-balatro/royal-flush-balatro-1-6.zip",
+   "size": 852271,
+   "updated": 1796245945234,
+   "versions": 1,
+   "origin": {
+    "post": "1577794448941781134",
+    "title": "Royal Flush_ A Balatro Player in 4 Suits",
+    "file": "balatro-royal-flush-mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1576871510063317023",
+   "slug": "chiikawa-friends",
+   "name": "Chiikawa Friends",
+   "moduleId": "chiikawa-friends",
+   "version": "2.2.0",
+   "author": "hn_.09",
+   "description": "Cute pastel Chiikawa player and app theme for Mochy Music. Player: four toggleable friends (Chiikawa, Hachiware, Usagi, teary friend) around a spinning round cover with ring, triple-layer cover aura, breathing glow, music ripples, blur bokeh, floating character bubbles, sunbeams, sparkle dust, twinkling sparkles, rising hearts, floating stars and corner doodles, bass-reactive pulse with a calm mode, and an alias name tag under the cover. Lyrics bloom shader with shimmer/sparkle Lyrics FX and 4 lyrics motion styles. Wavy or plain seek bar, frosted-glass control panel, codec chip with optional bitrate, like (star burst) and download buttons, Kanso icon set. 6 accent colours, 8 colour presets, player size 0.85x-1.15x, rounder covers, 3 glass blur levels. App: Chiikawa Bubbles wallpaper behind the whole app and the player, Fira Sans font, glass mini player, glass tab bar and blue settings sheets. Works in portrait and landscape. Shaders and icons adapted from Kanso by SaikoKurami. Customised by hn_.09. | Hình nền 1 giữ nguyên; chọn Hình nền 2 trong trình chọn kiểu player (giữ màn hình player để mở).",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games"
+   ],
+   "icon": "media/chiikawa-friends/icon.webp",
+   "banner": "media/chiikawa-friends/banner.webp",
+   "previews": [
+    "media/chiikawa-friends/preview-1.webp",
+    "media/chiikawa-friends/preview-2.webp",
+    "media/chiikawa-friends/preview-3.webp",
+    "media/chiikawa-friends/preview-4.webp",
+    "media/chiikawa-friends/preview-5.webp"
+   ],
+   "zip": "modules/chiikawa-friends/chiikawa-friends-2-2-0.zip",
+   "size": 1829515,
+   "updated": 1796270030679,
+   "versions": 1,
+   "origin": {
+    "post": "1576871510063317023",
+    "title": "Chiikawa friends",
+    "file": "Chiikawa_Friends_Wallpaper_Fixed_v2.2.1.zip"
+   }
+  },
+  {
+   "id": "1577634253943079005",
+   "slug": "rikuhachima-aru-collage",
+   "name": "Rikuhachima Aru collage",
+   "moduleId": "rikuhachima-aru-collage",
+   "version": "4.26",
+   "author": "flordelunazul",
+   "description": "A pop-art player in cyan, pink and navy with a photo background. Features a taped polaroid with seven selectable photos and an optional spinning vinyl, stars that pulse with the music, a tappable lyrics card, a rounded pill seek bar with a straight sound-wave line that jumps up on each beat, big song time, a beat ring wrapped around the disc, and a redesigned up-next ticket with a navy tab and a white stub, with loop and favourite buttons on either side of the transport controls. Four animated character stickers float around the polaroid.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Cassette & tape"
+   ],
+   "icon": "media/rikuhachima-aru-collage/icon.webp",
+   "banner": "media/rikuhachima-aru-collage/banner.webp",
+   "previews": [
+    "media/rikuhachima-aru-collage/preview-1.webp",
+    "media/rikuhachima-aru-collage/preview-2.webp"
+   ],
+   "zip": "modules/rikuhachima-aru-collage/rikuhachima-aru-collage-4-26.zip",
+   "size": 2162638,
+   "updated": 1796295206949,
+   "versions": 1,
+   "origin": {
+    "post": "1577634253943079005",
+    "title": "Rikuhachima Aru Theme",
+    "file": "rikuhachima-aru-collage-v4_26.zip"
+   }
+  },
+  {
+   "id": "1577920498023669870",
+   "slug": "hiyuki-test",
+   "name": "hiyuki theme",
+   "moduleId": "hiyuki-test",
+   "version": "2.27.0",
+   "author": "Community",
+   "description": "Hoa anh đào, polaroid dán băng keo, đĩa than quay cạnh, doodle sao và nốt nhạc",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/hiyuki-test/icon.webp",
+   "banner": "media/hiyuki-test/banner.webp",
+   "previews": [
+    "media/hiyuki-test/preview-1.webp",
+    "media/hiyuki-test/preview-2.webp"
+   ],
+   "zip": "modules/hiyuki-test/hiyuki-test-2-27-0.zip",
+   "size": 2787205,
+   "updated": 1796295479699,
+   "versions": 1,
+   "origin": {
+    "post": "1577920498023669870",
+    "title": "welcome to Hiyuki theme",
+    "file": "hiyuki-theme-v2_27_0.zip"
+   }
+  },
+  {
+   "id": "1577065130359791756",
+   "slug": "cristal-ola",
+   "name": "Cristal Vinilo",
+   "moduleId": "cristal-ola",
+   "version": "1.64.1",
+   "author": "Gavi_ys ccg",
+   "description": "REMASTER textured: adaptive background with film grain, plastic reflections and halftone dots; die-cut stickers (Music, Evangelion, Cinema/Alternative) scattered like real stickers. Note: due to code limitations, pure white covers cannot adapt their background automatically.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/cristal-ola/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/cristal-ola/preview-1.webp",
+    "media/cristal-ola/preview-2.webp",
+    "media/cristal-ola/preview-3.webp",
+    "media/cristal-ola/preview-4.webp",
+    "media/cristal-ola/preview-5.webp",
+    "media/cristal-ola/preview-6.webp",
+    "media/cristal-ola/preview-7.webp",
+    "media/cristal-ola/preview-8.webp"
+   ],
+   "zip": "modules/cristal-ola/cristal-ola-1-64-1.zip",
+   "size": 887825,
+   "updated": 1796331784226,
+   "versions": 1,
+   "origin": {
+    "post": "1577065130359791756",
+    "title": "Cristal Vinilo (v1.6.4 — Vinyl & Sleeve Theme",
+    "file": "Cristal-Vinilo-Mochy-v1-64-REMASTERr-OPTIMIZADO.zip"
+   }
+  },
+  {
+   "id": "1578285737034518628",
+   "slug": "wiki-theme",
+   "name": "Glitch Theme",
+   "moduleId": "wiki-theme",
+   "version": "2.31",
+   "author": "Claude",
+   "description": "Đĩa nửa ở góc trái, polaroid như ban đầu + glitch (lệch màu đỏ/cyan, xé hình theo nhạc), nền glitch, Up next viền glitch sát sound wave, nút Lặp lại + Yêu thích hai bên nút điều khiển",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/wiki-theme/icon.webp",
+   "banner": "media/wiki-theme/banner.webp",
+   "previews": [
+    "media/wiki-theme/preview-1.webp",
+    "media/wiki-theme/preview-2.webp"
+   ],
+   "zip": "modules/wiki-theme/wiki-theme-2-31.zip",
+   "size": 2812806,
+   "updated": 1796363059460,
+   "versions": 1,
+   "origin": {
+    "post": "1578285737034518628",
+    "title": "glitch theme",
+    "file": "glitch-theme-v42.zip"
+   }
+  },
+  {
+   "id": "1577279319850360832",
+   "slug": "kawaii-galaxy",
+   "name": "Your Waifu",
+   "moduleId": "kawaii-galaxy",
+   "version": "6.2",
+   "author": "Community",
+   "description": "Your Waifu: neon city player with a visual-novel dialogue box (name tab, blinking arrow, reactions to pause / like / new song, quick bar), liquid glass with adjustable transparency, 7 characters + 4 custom slots, rain / petals / leaves / snow, affinity hearts that count likes, emotes, cinematic mode. 5.0: atmosphere effects also in front of her (normal / intense), a chick that floats around the screen, tap the hearts to add affinity. Accessories: hats, wings and a tail hidden behind her, with position and size sliders. New interface style: RPG (gold-framed fantasy menu). Styles: Rose gothic, Pop comic, Blade gothic.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games"
+   ],
+   "icon": "media/kawaii-galaxy/icon.webp",
+   "banner": "media/kawaii-galaxy/banner.webp",
+   "previews": [
+    "media/kawaii-galaxy/preview-1.webp",
+    "media/kawaii-galaxy/preview-2.webp",
+    "media/kawaii-galaxy/preview-3.webp",
+    "media/kawaii-galaxy/preview-4.webp",
+    "media/kawaii-galaxy/preview-5.webp",
+    "media/kawaii-galaxy/preview-6.webp",
+    "media/kawaii-galaxy/preview-7.webp",
+    "media/kawaii-galaxy/preview-8.webp"
+   ],
+   "zip": "modules/kawaii-galaxy/kawaii-galaxy-6-2.zip",
+   "size": 4088186,
+   "updated": 1796454786504,
+   "versions": 1,
+   "origin": {
+    "post": "1577279319850360832",
+    "title": "Your Waifu",
+    "file": "your-waifu-v6_2.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1578489118986600548",
+   "slug": "sugar-ribbon",
+   "name": "Sugar Ribbon: Sanrio",
+   "moduleId": "sugar-ribbon",
+   "version": "2.7",
+   "author": "queasoh",
+   "description": "Coquette Sanrio player + bow-covered home, find & my box pages: palette picker, glass styles, audio-quality badge, falling stars and buddies, cutie lyrics shader",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games"
+   ],
+   "icon": "media/sugar-ribbon/icon.webp",
+   "banner": "media/sugar-ribbon/banner.webp",
+   "previews": [
+    "media/sugar-ribbon/preview-1.webp",
+    "media/sugar-ribbon/preview-2.webp",
+    "media/sugar-ribbon/preview-3.webp",
+    "media/sugar-ribbon/preview-4.webp",
+    "media/sugar-ribbon/preview-5.webp",
+    "media/sugar-ribbon/preview-6.webp",
+    "media/sugar-ribbon/preview-7.webp",
+    "media/sugar-ribbon/preview-8.webp"
+   ],
+   "zip": "modules/sugar-ribbon/sugar-ribbon-2-7.zip",
+   "size": 1307427,
+   "updated": 1796496540723,
+   "versions": 1,
+   "origin": {
+    "post": "1578489118986600548",
+    "title": "Sanrio theme",
+    "file": "sanrio_theme_player-v2_7.zip"
+   }
+  },
+  {
+   "id": "1578841748350963843",
+   "slug": "yamada-live",
+   "name": "Kessoku Live · Bocchi Rock",
+   "moduleId": "yamada-live",
+   "version": "1.9.9",
+   "author": "hn_.09",
+   "description": "Kessoku Live · Bocchi Background: adds a subdued anime livehouse stage image behind the existing character shaders and player content; preserves original lyrics and effects.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/yamada-live/icon.webp",
+   "banner": "media/yamada-live/banner.webp",
+   "previews": [
+    "media/yamada-live/preview-1.webp",
+    "media/yamada-live/preview-2.webp",
+    "media/yamada-live/preview-3.webp",
+    "media/yamada-live/preview-4.webp",
+    "media/yamada-live/preview-5.webp",
+    "media/yamada-live/preview-6.webp"
+   ],
+   "zip": "modules/yamada-live/yamada-live-1-9-9.zip",
+   "size": 8781209,
+   "updated": 1796530873171,
+   "versions": 2,
+   "origin": {
+    "post": "1578841748350963843",
+    "title": "kessoku band theme",
+    "file": "BTR_Hitori_goto_v2.zip"
+   }
+  },
+  {
+   "id": "1578996794078003371",
+   "slug": "phantom-bar",
+   "name": "Phantom Bar",
+   "moduleId": "phantom-bar",
+   "version": "2.5",
+   "author": "Danz",
+   "description": "Persona 5 inspired mini player with screenshot-matched control proportions",
+   "kind": "look",
+   "tags": [
+    "Themes",
+    "Anime & games"
+   ],
+   "icon": "media/phantom-bar/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/phantom-bar/preview-1.webp"
+   ],
+   "zip": "modules/phantom-bar/phantom-bar-2-5.zip",
+   "size": 3797220,
+   "updated": 1796532638777,
+   "versions": 1,
+   "origin": {
+    "post": "1578996794078003371",
+    "title": "Phantom Bar (Persona 5 inspired Mini player and navigation bar)",
+    "file": "phantom-bar-persona5-controls-v2.5.mochyymodule"
+   }
+  },
+  {
+   "id": "1579088419806646282",
+   "slug": "bocchi-glass",
+   "name": "Bocchi Glass",
+   "moduleId": "bocchi-glass",
+   "version": "4.0",
+   "author": "mospices credit to vitro by itshedimisawi and ka1rw for the music player)",
+   "description": "idk what to put here i just like bochi",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games"
+   ],
+   "icon": "media/bocchi-glass/icon.webp",
+   "banner": "media/bocchi-glass/banner.webp",
+   "previews": [
+    "media/bocchi-glass/preview-1.webp",
+    "media/bocchi-glass/preview-2.webp"
+   ],
+   "zip": "modules/bocchi-glass/bocchi-glass-4-0.zip",
+   "size": 3400088,
+   "updated": 1796554447724,
+   "versions": 2,
+   "origin": {
+    "post": "1579088419806646282",
+    "title": "bochi the rock music player",
+    "file": "bocchi-AHHHHMUSIC.zip"
+   }
+  },
+  {
+   "id": "1575572886976987247",
+   "slug": "ambient-cover-flow",
+   "name": "Ambient Cover Flow",
+   "moduleId": "ambient-cover-flow",
+   "version": "14.3",
+   "author": "RYD",
+   "description": "Prism Flow: Crystal Cover Flow with a bass-reactive cover halo, a flowing multicolour edge glow on the main card, glass tinted by the playing cover. Ambient background, lyrics and controls retained.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/ambient-cover-flow/icon.webp",
+   "banner": "media/ambient-cover-flow/banner.webp",
+   "previews": [
+    "media/ambient-cover-flow/preview-1.webp",
+    "media/ambient-cover-flow/preview-2.webp",
+    "media/ambient-cover-flow/preview-3.webp",
+    "media/ambient-cover-flow/preview-4.webp",
+    "media/ambient-cover-flow/preview-5.webp",
+    "media/ambient-cover-flow/preview-6.webp",
+    "media/ambient-cover-flow/preview-7.webp",
+    "media/ambient-cover-flow/preview-8.webp"
+   ],
+   "zip": "modules/ambient-cover-flow/ambient-cover-flow-14-3.zip",
+   "size": 287281,
+   "updated": 1796559652136,
+   "versions": 1,
+   "origin": {
+    "post": "1575572886976987247",
+    "title": "Ambient Cover Flow 👌",
+    "file": "Ambient-Cover-Flow-GL.zip"
+   }
+  },
+  {
+   "id": "1573976688499499128",
+   "slug": "ultimmersive-player",
+   "name": "Ultimmersive",
+   "moduleId": "ultimmersive-player",
+   "version": "1.2",
+   "author": "yunjxz",
+   "description": "Fullscreen Canvas player with compact album info and thick seek bar",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/ultimmersive-player/icon.webp",
+   "banner": "media/ultimmersive-player/banner.webp",
+   "previews": [
+    "media/ultimmersive-player/preview-1.webp",
+    "media/ultimmersive-player/preview-2.webp",
+    "media/ultimmersive-player/preview-3.webp"
+   ],
+   "zip": "modules/ultimmersive-player/ultimmersive-player-1-2.zip",
+   "size": 204650,
+   "updated": 1796583481732,
+   "versions": 1,
+   "origin": {
+    "post": "1573976688499499128",
+    "title": "ULTIMMERSIVE",
+    "file": "UltimmersiveV1_2.zip"
+   }
+  },
+  {
+   "id": "1579211458389082192",
+   "slug": "chunky",
+   "name": "Chunky",
+   "moduleId": "chunky",
+   "version": "beta1.0.9",
+   "author": "daybroken",
+   "description": "Neo-brutalist pop: thick outlines, hard shadows, candy colours.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/chunky/icon.webp",
+   "banner": "media/chunky/banner.webp",
+   "previews": [
+    "media/chunky/preview-1.webp",
+    "media/chunky/preview-2.webp",
+    "media/chunky/preview-3.webp",
+    "media/chunky/preview-4.webp"
+   ],
+   "zip": "modules/chunky/chunky-beta1-0-9.zip",
+   "size": 384385,
+   "updated": 1796583869764,
+   "versions": 1,
+   "origin": {
+    "post": "1579211458389082192",
+    "title": "CHUNKY [BETA]",
+    "file": "chunky-beta1_0_9.zip"
+   }
+  },
+  {
+   "id": "1579141479723700317",
+   "slug": "feather",
+   "name": "Feather As",
+   "moduleId": "feather",
+   "version": "1.18",
+   "author": "daybroken",
+   "description": "Minimal player with a colour glow that pulses with the music, shuffle/repeat, codec, queue and menu chips, plus a matte-black home page with thin glowing rims. Liquid glass bars based on VitroGlass by alec.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Minimal"
+   ],
+   "icon": "media/feather/icon.webp",
+   "banner": "media/feather/banner.webp",
+   "previews": [
+    "media/feather/preview-1.webp",
+    "media/feather/preview-2.webp",
+    "media/feather/preview-3.webp",
+    "media/feather/preview-4.webp",
+    "media/feather/preview-5.webp",
+    "media/feather/preview-6.webp",
+    "media/feather/preview-7.webp",
+    "media/feather/preview-8.webp"
+   ],
+   "zip": "modules/feather/feather-1-18.zip",
+   "size": 2333695,
+   "updated": 1796626954382,
+   "versions": 2,
+   "origin": {
+    "post": "1579141479723700317",
+    "title": "FEATHER AS",
+    "file": "feather-v1_18.zip"
+   }
+  },
+  {
+   "id": "1576709633555439766",
+   "slug": "now-playing-pod",
+   "name": "Now Playing Pod",
+   "moduleId": "now-playing-pod",
+   "version": "1.10.1",
+   "author": "Community",
+   "description": "Reproductor con disco de controles, Cover Flow y Pod Sheet (portada a pantalla completa, botones de la rueda y liquid glass)",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Vinyl & discs"
+   ],
+   "icon": "media/now-playing-pod/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/now-playing-pod/preview-1.webp",
+    "media/now-playing-pod/preview-2.webp",
+    "media/now-playing-pod/preview-3.webp",
+    "media/now-playing-pod/preview-4.webp",
+    "media/now-playing-pod/preview-5.webp",
+    "media/now-playing-pod/preview-6.webp",
+    "media/now-playing-pod/preview-7.webp",
+    "media/now-playing-pod/preview-8.webp"
+   ],
+   "zip": "modules/now-playing-pod/now-playing-pod-1-10-1.zip",
+   "size": 11393,
+   "updated": 1796692381549,
+   "versions": 1,
+   "origin": {
+    "post": "1576709633555439766",
+    "title": "ClickPod",
+    "file": "now-playing-pod_mochyymodule_1_1.zip"
+   }
+  },
+  {
+   "id": "1579687235769597982",
+   "slug": "diva-turquesa",
+   "name": "Hatsune Miku",
+   "moduleId": "diva-turquesa",
+   "version": "1.7",
+   "author": "Joseph007james",
+   "description": "Tema de Miku: fondo de Miku, vista disco, video o letras, Miku chibi y barra de cebollín",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Anime & games"
+   ],
+   "icon": "media/diva-turquesa/icon.webp",
+   "banner": "media/diva-turquesa/banner.webp",
+   "previews": [
+    "media/diva-turquesa/preview-1.webp",
+    "media/diva-turquesa/preview-2.webp",
+    "media/diva-turquesa/preview-3.webp",
+    "media/diva-turquesa/preview-4.webp",
+    "media/diva-turquesa/preview-5.webp"
+   ],
+   "zip": "modules/diva-turquesa/diva-turquesa-1-7.zip",
+   "size": 819916,
+   "updated": 1796697186177,
+   "versions": 1,
+   "origin": {
+    "post": "1579687235769597982",
+    "title": "Hatsune Miku 🎵",
+    "file": "Hatsune-Miku.mochyymodule.zip"
+   },
+   "category": "looks"
+  },
+  {
+   "id": "1579734009527803934",
+   "slug": "itachi-void",
+   "name": "Itachi Void",
+   "moduleId": "itachi-void",
+   "version": "2.4",
+   "author": "Rishu",
+   "description": "Sharingan player: galaxy glass, spinning eye, character cutouts",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games"
+   ],
+   "icon": "media/itachi-void/icon.webp",
+   "banner": "media/itachi-void/banner.webp",
+   "previews": [
+    "media/itachi-void/preview-1.webp",
+    "media/itachi-void/preview-2.webp"
+   ],
+   "zip": "modules/itachi-void/itachi-void-2-4.zip",
+   "size": 2150426,
+   "updated": 1796708337910,
+   "versions": 1,
+   "origin": {
+    "post": "1579734009527803934",
+    "title": "Itachi Void for Mochy",
+    "file": "itachi-void.mochyymodule_6.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1579743895133102112",
+   "slug": "afterglow",
+   "name": "ig player— minimal",
+   "moduleId": "afterglow",
+   "version": "1.0.0",
+   "author": "op_raqib",
+   "description": "Black stage, gradient waveform box and a glowing play button.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/afterglow/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/afterglow/preview-1.webp",
+    "media/afterglow/preview-2.webp"
+   ],
+   "zip": "modules/afterglow/afterglow-1-0-0.zip",
+   "size": 39998,
+   "updated": 1796710694822,
+   "versions": 1,
+   "origin": {
+    "post": "1579743895133102112",
+    "title": "Minimal player— Instagram style",
+    "file": "ig-player-minimal.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1579714001317789869",
+   "slug": "am-style",
+   "name": "AM Style",
+   "moduleId": "am-style",
+   "version": "1.7",
+   "author": "Joseph007james",
+   "description": "Now Playing inspired by Apple Music: animated cover colors, shrinking cover on pause, clean controls",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/am-style/icon.webp",
+   "banner": "media/am-style/banner.webp",
+   "previews": [
+    "media/am-style/preview-1.webp",
+    "media/am-style/preview-2.webp",
+    "media/am-style/preview-3.webp",
+    "media/am-style/preview-4.webp",
+    "media/am-style/preview-5.webp",
+    "media/am-style/preview-6.webp",
+    "media/am-style/preview-7.webp",
+    "media/am-style/preview-8.webp"
+   ],
+   "zip": "modules/am-style/am-style-1-7.zip",
+   "size": 195196,
+   "updated": 1796758922593,
+   "versions": 1,
+   "origin": {
+    "post": "1579714001317789869",
+    "title": "AM Style",
+    "file": "AM-Style.mochyymodule.zip"
+   },
+   "category": "looks"
+  },
+  {
+   "id": "1575112001385144370",
+   "slug": "cd-archive",
+   "name": "CD Archive",
+   "moduleId": "cd-archive",
+   "version": "4.3",
+   "author": "Community",
+   "description": "CD player styles: CD in case (opens and swaps discs), loose CD with disc carousel and a This one! button, CD Orbit (full-screen 3D discs: line, straight gallery or circle) and Collage. Optional plastic textures, animated art on the disc, selectable backgrounds (including the song's animated cover) and an adaptive bottom gradient that follows the playing song. New in v3.9/4.0: Discman style (full-screen white Sony Discman: big LCD for the video, only the cover disc in a large bay, tappable printed buttons) and a Screen option for it. Earlier: v3.7 removed the Lyrics + disc style, all options in English, adaptive bottom gradient on by default.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/cd-archive/icon.webp",
+   "banner": "media/cd-archive/banner.webp",
+   "previews": [
+    "media/cd-archive/preview-1.webp",
+    "media/cd-archive/preview-2.webp",
+    "media/cd-archive/preview-3.webp",
+    "media/cd-archive/preview-4.webp",
+    "media/cd-archive/preview-5.webp",
+    "media/cd-archive/preview-6.webp",
+    "media/cd-archive/preview-7.webp",
+    "media/cd-archive/preview-8.webp"
+   ],
+   "zip": "modules/cd-archive/cd-archive-4-3.zip",
+   "size": 1017067,
+   "updated": 1796775270982,
+   "versions": 1,
+   "origin": {
+    "post": "1575112001385144370",
+    "title": "Immersive CD",
+    "file": "cd-archive_mochyymodule_v4_3.zip"
+   }
+  },
+  {
+   "id": "1573280525685231746",
+   "slug": "sn-float",
+   "name": "Sn-Float",
+   "moduleId": "Sn-Float",
+   "version": "1.56",
+   "author": "Azaraeth(Solora-N)",
+   "description": "A simple, minimalistic player with edge lyrics in 5 styles (including a word-by-word Focus karaoke), a visualizer with 9 selectable styles (bars, mirror, dots, wave, area, LED, capsules, needles, aurora) on the right edge, a seek bar in 4 styles (line, wave, dots, equalizer), a sharp album cover with an adjustable shadow in 4 positions, an optional minimal queue bar and clean floating controls with liquid glass bars. The side buttons can be shown, faded out or deleted.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games",
+    "Minimal"
+   ],
+   "icon": "media/sn-float/icon.webp",
+   "banner": "media/sn-float/banner.webp",
+   "previews": [
+    "media/sn-float/preview-1.webp",
+    "media/sn-float/preview-2.webp",
+    "media/sn-float/preview-3.webp",
+    "media/sn-float/preview-4.webp",
+    "media/sn-float/preview-5.webp",
+    "media/sn-float/preview-6.webp",
+    "media/sn-float/preview-7.webp",
+    "media/sn-float/preview-8.webp"
+   ],
+   "zip": "modules/sn-float/sn-float-1-56.zip",
+   "size": 188730,
+   "updated": 1796781862614,
+   "versions": 1,
+   "origin": {
+    "post": "1573280525685231746",
+    "title": "Sn-Float — Minimalsictic Player",
+    "file": "Sn-Float.zip"
+   }
+  },
+  {
+   "id": "1580281112452927669",
+   "slug": "nirvana-grunge",
+   "name": "Nirvana Grunge",
+   "moduleId": "nirvana-grunge",
+   "version": "1.0",
+   "author": "Community",
+   "description": "Nirvana Grunge : thème noir, blanc cassé et gris, collages rock et détails monochromes.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/nirvana-grunge/icon.webp",
+   "banner": "media/nirvana-grunge/banner.webp",
+   "previews": [
+    "media/nirvana-grunge/preview-1.webp",
+    "media/nirvana-grunge/preview-2.webp",
+    "media/nirvana-grunge/preview-3.webp",
+    "media/nirvana-grunge/preview-4.webp",
+    "media/nirvana-grunge/preview-5.webp",
+    "media/nirvana-grunge/preview-6.webp",
+    "media/nirvana-grunge/preview-7.webp"
+   ],
+   "zip": "modules/nirvana-grunge/nirvana-grunge-1-0.zip",
+   "size": 4117123,
+   "updated": 1796838777412,
+   "versions": 1,
+   "origin": {
+    "post": "1580281112452927669",
+    "title": "Nirvana prototype",
+    "file": "Nirvana_Theme_corrige.zip"
+   }
+  },
+  {
+   "id": "1580289333879898184",
+   "slug": "capricorn-edgerunners",
+   "name": "Capricorn // Edgerunners",
+   "moduleId": "capricorn-edgerunners",
+   "version": "1.5",
+   "author": "dguer",
+   "description": "Neon rojo y verde sobre negro: Capri vigilando un disco que gira, letra al centro y barra de cristal.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/capricorn-edgerunners/icon.webp",
+   "banner": "media/capricorn-edgerunners/banner.webp",
+   "previews": [
+    "media/capricorn-edgerunners/preview-1.webp",
+    "media/capricorn-edgerunners/preview-2.webp"
+   ],
+   "zip": "modules/capricorn-edgerunners/capricorn-edgerunners-1-5.zip",
+   "size": 1211395,
+   "updated": 1796840737553,
+   "versions": 1,
+   "origin": {
+    "post": "1580289333879898184",
+    "title": "Capricorn __ Edgerunners",
+    "file": "capricorn-edgerunners.mochyymodule.zip"
+   },
+   "category": "looks",
+   "subcategory": "theme"
+  },
+  {
+   "id": "1574429562434093117",
+   "slug": "cassette-queue",
+   "name": "Cassette Queue",
+   "moduleId": "cassette-queue",
+   "version": "2.9.16",
+   "author": "Community",
+   "description": "Vertical cassette with the next songs as spines. Styles: classic, closed case, info insert. Immersive swap animation, plastic textures, players Cassette Queue / Pixel Deck / Cassette Shelf / Cassette Stage / Sony Player, adaptive color and wood backgrounds, animated cover art. 2.9.13: 6 lyric styles over the cassette (or off) and a native up-next list option. 2.9.15: new full-screen Sony Player style (video screen on top, speaker, text bar, tape buttons, cassette window). 2.9.16: fixed the cassette song title, spinning reels and screws not showing (blocks nested more than 4 groups deep were skipped by Mochy); Sony Player can turn the video off.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Cassette & tape",
+    "Retro & terminal"
+   ],
+   "icon": "media/cassette-queue/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/cassette-queue/preview-1.webp",
+    "media/cassette-queue/preview-2.webp",
+    "media/cassette-queue/preview-3.webp",
+    "media/cassette-queue/preview-4.webp",
+    "media/cassette-queue/preview-5.webp",
+    "media/cassette-queue/preview-6.webp",
+    "media/cassette-queue/preview-7.webp",
+    "media/cassette-queue/preview-8.webp"
+   ],
+   "zip": "modules/cassette-queue/cassette-queue-2-9-16.zip",
+   "size": 8843567,
+   "updated": 1796843848373,
+   "versions": 1,
+   "origin": {
+    "post": "1574429562434093117",
+    "title": "Immersive cassette",
+    "file": "cassette-queue_mochymodule_v2_9_16.zip"
+   }
+  },
+  {
+   "id": "1577617426944888925",
+   "slug": "rezchy-evo",
+   "name": "REZCHY EVOLUTION",
+   "moduleId": "rezchy_evo",
+   "version": "1.23.4",
+   "author": "daybroken",
+   "description": "RezChy theme for the player, mini player and nav bar (3 dock styles: RezChy, frosted glass, liquid glass), with smoother motion and themed menus/sheets. Inspired by Reze - Chainsaw Man. Also themes the home page (swipe banner, RezChy cards and lists).",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/rezchy-evo/icon.webp",
+   "banner": "media/rezchy-evo/banner.webp",
+   "previews": [
+    "media/rezchy-evo/preview-1.webp",
+    "media/rezchy-evo/preview-2.webp",
+    "media/rezchy-evo/preview-3.webp",
+    "media/rezchy-evo/preview-4.webp",
+    "media/rezchy-evo/preview-5.webp",
+    "media/rezchy-evo/preview-6.webp",
+    "media/rezchy-evo/preview-7.webp",
+    "media/rezchy-evo/preview-8.webp"
+   ],
+   "zip": "modules/rezchy-evo/rezchy-evo-1-23-4.zip",
+   "size": 556744,
+   "updated": 1796879385330,
+   "versions": 1,
+   "origin": {
+    "post": "1577617426944888925",
+    "title": "REZCHY EVOLUTION",
+    "file": "rezchy_evo_1_23_4.zip"
+   }
+  },
+  {
+   "id": "1580474510740553909",
+   "slug": "gta6-vice-city",
+   "name": "GTA 6 Vice City",
+   "moduleId": "gta6-vice-city",
+   "version": "1.0",
+   "author": "Rishu",
+   "description": "GTA 6 Vice City liquid glass music player with Lucia & Jason cutouts, spinning character disc, and Vice City home screen.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Vinyl & discs",
+    "Anime & games"
+   ],
+   "icon": "media/gta6-vice-city/icon.webp",
+   "banner": "media/gta6-vice-city/banner.webp",
+   "previews": [
+    "media/gta6-vice-city/preview-1.webp",
+    "media/gta6-vice-city/preview-2.webp"
+   ],
+   "zip": "modules/gta6-vice-city/gta6-vice-city-1-0.zip",
+   "size": 2511581,
+   "updated": 1796884887157,
+   "versions": 1,
+   "origin": {
+    "post": "1580474510740553909",
+    "title": "GTA 6 Vice City",
+    "file": "gta6-vice-city.mochyymodule.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1579988114695524462",
+   "slug": "ado-blue-rose",
+   "name": "Ado • Blue Rose",
+   "moduleId": "ado-blue-rose",
+   "version": "3.3",
+   "author": "Community",
+   "description": "Ado Blue Rose 3.3 : 3 lecteurs (Rose Bleue Ado, Zine Vivarium, Rose Bleue classique), page « Ado Board » (moodboard, pellicule, patchs, stickers, bandeaux de texte, titres en pastilles), widgets d’accueil, bandeau lune en bibliothèque et 4 fonds d’appli (Ado / classique, roses / collage).",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/ado-blue-rose/icon.webp",
+   "banner": "media/ado-blue-rose/banner.webp",
+   "previews": [
+    "media/ado-blue-rose/preview-1.webp",
+    "media/ado-blue-rose/preview-2.webp",
+    "media/ado-blue-rose/preview-3.webp",
+    "media/ado-blue-rose/preview-4.webp",
+    "media/ado-blue-rose/preview-5.webp",
+    "media/ado-blue-rose/preview-6.webp",
+    "media/ado-blue-rose/preview-7.webp",
+    "media/ado-blue-rose/preview-8.webp"
+   ],
+   "zip": "modules/ado-blue-rose/ado-blue-rose-3-3.zip",
+   "size": 15581400,
+   "updated": 1796888054958,
+   "versions": 3,
+   "origin": {
+    "post": "1579988114695524462",
+    "title": "Ado protype module",
+    "file": "ado_blue_rose_module_v3_6.zip"
+   }
+  },
+  {
+   "id": "1577437093280481341",
+   "slug": "guava",
+   "name": "Guava",
+   "moduleId": "guava",
+   "version": "1.0.2",
+   "author": "op_raqib",
+   "description": "Guava now-playing layout for Mochy.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/guava/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/guava/preview-1.webp",
+    "media/guava/preview-2.webp",
+    "media/guava/preview-3.webp",
+    "media/guava/preview-4.webp"
+   ],
+   "zip": "modules/guava/guava-1-0-2.zip",
+   "size": 256108,
+   "updated": 1796902305139,
+   "versions": 1,
+   "origin": {
+    "post": "1577437093280481341",
+    "title": "Guava —very tasty, trust me",
+    "file": "guava.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1580592517198520520",
+   "slug": "com-mahiru-music",
+   "name": "Mahiru Shiina",
+   "moduleId": "com.mahiru.music",
+   "version": "1.0.0",
+   "author": "SHADE",
+   "description": "Golden Hour anime-inspired theme with the supplied Mahiru manga collage as the home wallpaper and a clean transparent seated glasses Mahiru cutout beside Recently Played.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games",
+    "Minimal"
+   ],
+   "icon": "media/com-mahiru-music/icon.webp",
+   "banner": "media/com-mahiru-music/banner.webp",
+   "previews": [
+    "media/com-mahiru-music/preview-1.webp"
+   ],
+   "zip": "modules/com-mahiru-music/com-mahiru-music-1-0-0.zip",
+   "size": 2391023,
+   "updated": 1796913169290,
+   "versions": 1,
+   "origin": {
+    "post": "1580592517198520520",
+    "title": "MAHIRU UI",
+    "file": "mahiru-ui.zip"
+   }
+  },
+  {
+   "id": "1573357652115984504",
+   "slug": "vitro-glass",
+   "name": "VitroGlass",
+   "moduleId": "vitro-glass",
+   "version": "2.1",
+   "author": "alec",
+   "description": "Apple's liquid glass, right in your Mochy!",
+   "kind": "other",
+   "tags": [
+    "Other",
+    "Glass"
+   ],
+   "icon": "media/vitro-glass/icon.webp",
+   "banner": "media/vitro-glass/banner.webp",
+   "previews": [
+    "media/vitro-glass/preview-1.webp",
+    "media/vitro-glass/preview-2.webp",
+    "media/vitro-glass/preview-3.webp",
+    "media/vitro-glass/preview-4.webp",
+    "media/vitro-glass/preview-5.webp",
+    "media/vitro-glass/preview-6.webp",
+    "media/vitro-glass/preview-7.webp",
+    "media/vitro-glass/preview-8.webp"
+   ],
+   "zip": "modules/vitro-glass/vitro-glass-2-1.zip",
+   "size": 1295802,
+   "updated": 1796918372511,
+   "versions": 1,
+   "origin": {
+    "post": "1573357652115984504",
+    "title": "VitroGlass",
+    "file": "vitroglass-2.1.zip"
+   }
+  },
+  {
+   "id": "1580485023272927324",
+   "slug": "oguri-cap-manga-runner",
+   "name": "Oguri Cap Manga Gold v3.5.3",
+   "moduleId": "oguri-cap-manga-runner",
+   "version": "3.5.3",
+   "author": "hn_.09",
+   "description": "Oguri Cap manga player in cream, honey-gold and navy: motion portrait with a gold panel frame, bass-reactive aura and spectrum, finish-line light sweep on every new song, falling carrots, twinkling stars, gold bokeh, chibi stickers, glass nav bar, mini player and manga speech-bubble floating lyrics.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games"
+   ],
+   "icon": "media/oguri-cap-manga-runner/icon.webp",
+   "banner": "media/oguri-cap-manga-runner/banner.webp",
+   "previews": [
+    "media/oguri-cap-manga-runner/preview-1.webp",
+    "media/oguri-cap-manga-runner/preview-2.webp",
+    "media/oguri-cap-manga-runner/preview-3.webp",
+    "media/oguri-cap-manga-runner/preview-4.webp",
+    "media/oguri-cap-manga-runner/preview-5.webp"
+   ],
+   "zip": "modules/oguri-cap-manga-runner/oguri-cap-manga-runner-3-5-3.zip",
+   "size": 7453751,
+   "updated": 1796921318662,
+   "versions": 1,
+   "origin": {
+    "post": "1580485023272927324",
+    "title": "Oguri cap manga",
+    "file": "Oguri_Cap_Manga_v3_5_3.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1580696349869875332",
+   "slug": "undertale-determination",
+   "name": "Undertale • Détermination",
+   "moduleId": "undertale-determination",
+   "version": "1.0",
+   "author": "Community",
+   "description": "Undertale 1.0 : un lecteur « Détermination » (boîtes de dialogue, SOUL qui bat, bouton J’aime en cœur), page « Journal du Souterrain » (album photo, pellicule, les 7 âmes, bandeaux de texte), widgets d’accueil, boîte de sauvegarde en bibliothèque, paroles plein écran, 9 fonds d’appli (Ruines, Snowdin, Cascade, Hotland…), compagnon au choix (Flowey, le chien, Napstablook), pétales d’or ou neige, point de sauvegarde derrière la pochette.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/undertale-determination/icon.webp",
+   "banner": "media/undertale-determination/banner.webp",
+   "previews": [
+    "media/undertale-determination/preview-1.webp",
+    "media/undertale-determination/preview-2.webp",
+    "media/undertale-determination/preview-3.webp",
+    "media/undertale-determination/preview-4.webp",
+    "media/undertale-determination/preview-5.webp",
+    "media/undertale-determination/preview-6.webp",
+    "media/undertale-determination/preview-7.webp",
+    "media/undertale-determination/preview-8.webp"
+   ],
+   "zip": "modules/undertale-determination/undertale-determination-1-0.zip",
+   "size": 4154796,
+   "updated": 1796937777727,
+   "versions": 1,
+   "origin": {
+    "post": "1580696349869875332",
+    "title": "UNDERTALE MODULE ❤️🤤",
+    "file": "undertale_determination_module_v1_0.zip"
+   }
+  },
+  {
+   "id": "1577667427884335144",
+   "slug": "crystal-side-cover",
+   "name": "Crystal Side Cover",
+   "moduleId": "crystal-side-cover",
+   "version": "3.4",
+   "author": "Community",
+   "description": "Giant spinning cover cut by the screen edge, a glowing audio ring, lyrics on the right, vertical controls. Optional rain on glass and twinkling stars over the whole screen. Optional landscape layout.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass"
+   ],
+   "icon": "media/crystal-side-cover/icon.webp",
+   "banner": "media/crystal-side-cover/banner.webp",
+   "previews": [
+    "media/crystal-side-cover/preview-1.webp",
+    "media/crystal-side-cover/preview-2.webp",
+    "media/crystal-side-cover/preview-3.webp"
+   ],
+   "zip": "modules/crystal-side-cover/crystal-side-cover-3-4.zip",
+   "size": 158254,
+   "updated": 1796956994573,
+   "versions": 1,
+   "origin": {
+    "post": "1577667427884335144",
+    "title": "Crystal Side Cover – spinning cover + audio ring player",
+    "file": "crystal-side-cover.mochyymodule_5.zip"
+   }
+  },
+  {
+   "id": "1580177050906525857",
+   "slug": "still",
+   "name": "Still",
+   "moduleId": "still",
+   "version": "3.1",
+   "author": "Stern",
+   "description": "A calm, minimal look for Mochy, plus Folio: a player that reads like a book.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/still/icon.webp",
+   "banner": "media/still/banner.webp",
+   "previews": [
+    "media/still/preview-1.webp",
+    "media/still/preview-2.webp",
+    "media/still/preview-3.webp",
+    "media/still/preview-4.webp",
+    "media/still/preview-5.webp",
+    "media/still/preview-6.webp",
+    "media/still/preview-7.webp",
+    "media/still/preview-8.webp"
+   ],
+   "zip": "modules/still/still-3-1.zip",
+   "size": 210348,
+   "updated": 1796957571160,
+   "versions": 1,
+   "origin": {
+    "post": "1580177050906525857",
+    "title": "Still And Folio",
+    "file": "still-v3.1.mochyymodule.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1580808054457376788",
+   "slug": "undertale-player",
+   "name": "Undertale Player",
+   "moduleId": "undertale-player",
+   "version": "1.12",
+   "author": "Community",
+   "description": "Reproductor estilo Undertale: 10 personajes, 5 escenarios, barra FIGHT, daño al pausar y corazón al dar like",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/undertale-player/icon.webp",
+   "banner": "media/undertale-player/banner.webp",
+   "previews": [
+    "media/undertale-player/preview-1.webp",
+    "media/undertale-player/preview-2.webp",
+    "media/undertale-player/preview-3.webp",
+    "media/undertale-player/preview-4.webp",
+    "media/undertale-player/preview-5.webp",
+    "media/undertale-player/preview-6.webp",
+    "media/undertale-player/preview-7.webp"
+   ],
+   "zip": "modules/undertale-player/undertale-player-1-12.zip",
+   "size": 2335408,
+   "updated": 1796964424813,
+   "versions": 1,
+   "origin": {
+    "post": "1580808054457376788",
+    "title": "Undertale",
+    "file": "undertale-player-v1_12.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1578340401176248420",
+   "slug": "wasteland-radio",
+   "name": "Wasteland Radio",
+   "moduleId": "wasteland-radio",
+   "version": "1.11.0",
+   "author": "flordelunazul",
+   "description": "A retro-futuristic wrist-computer radio in phosphor green, amber, ice blue, orange, dark blue or red. Station list, CRT-tinted cover, a live oscilloscope, a segmented seek bar, terminal-style lyrics and tactile buttons with status lights. Scales to any screen, with adjustable size. Library and home are now live shaders (no GIFs).",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Retro & terminal"
+   ],
+   "icon": "media/wasteland-radio/icon.webp",
+   "banner": "media/wasteland-radio/banner.webp",
+   "previews": [
+    "media/wasteland-radio/preview-1.webp",
+    "media/wasteland-radio/preview-2.webp",
+    "media/wasteland-radio/preview-3.webp",
+    "media/wasteland-radio/preview-4.webp",
+    "media/wasteland-radio/preview-5.webp",
+    "media/wasteland-radio/preview-6.webp",
+    "media/wasteland-radio/preview-7.webp",
+    "media/wasteland-radio/preview-8.webp"
+   ],
+   "zip": "modules/wasteland-radio/wasteland-radio-1-11-0.zip",
+   "size": 5607898,
+   "updated": 1796971874494,
+   "versions": 1,
+   "origin": {
+    "post": "1578340401176248420",
+    "title": "Wasteland Radio — A Pip-Boy Inspired Phosphor Player Module",
+    "file": "wasteland-radio-live-mochymodule.zip"
+   }
+  },
+  {
+   "id": "1577945857142161498",
+   "slug": "stash-orbit-player",
+   "name": "Stash Orbo",
+   "moduleId": "stash-orbit-player",
+   "version": "5.0.3",
+   "author": "Varun",
+   "description": "Dark Now Playing screen with square art, 6 colour backgrounds, live lyrics and smooth transitions",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/stash-orbit-player/icon.webp",
+   "banner": "media/stash-orbit-player/banner.webp",
+   "previews": [
+    "media/stash-orbit-player/preview-1.webp",
+    "media/stash-orbit-player/preview-2.webp",
+    "media/stash-orbit-player/preview-3.webp",
+    "media/stash-orbit-player/preview-4.webp",
+    "media/stash-orbit-player/preview-5.webp",
+    "media/stash-orbit-player/preview-6.webp",
+    "media/stash-orbit-player/preview-7.webp",
+    "media/stash-orbit-player/preview-8.webp"
+   ],
+   "zip": "modules/stash-orbit-player/stash-orbit-player-5-0-3.zip",
+   "size": 402004,
+   "updated": 1796973687578,
+   "versions": 1,
+   "origin": {
+    "post": "1577945857142161498",
+    "title": "Stash Orbo Player Module",
+    "file": "stash-orbo.mochyymodule_2.zip"
+   }
+  },
+  {
+   "id": "1580663969318707372",
+   "slug": "bayonetta",
+   "name": "Bayonetta",
+   "moduleId": "bayonetta",
+   "version": "1.7-bayonetta",
+   "author": "blaisette",
+   "description": "Bayonetta player theme for Mochy with native like imageOn state, seamless ribbon animation, custom font and toggleable dance GIF slot.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/bayonetta/icon.webp",
+   "banner": "media/bayonetta/banner.webp",
+   "previews": [
+    "media/bayonetta/preview-1.webp",
+    "media/bayonetta/preview-2.webp",
+    "media/bayonetta/preview-3.webp",
+    "media/bayonetta/preview-4.webp",
+    "media/bayonetta/preview-5.webp",
+    "media/bayonetta/preview-6.webp"
+   ],
+   "zip": "modules/bayonetta/bayonetta-1-7-bayonetta.zip",
+   "size": 10920374,
+   "updated": 1796985871108,
+   "versions": 1,
+   "origin": {
+    "post": "1580663969318707372",
+    "title": "Bayonetta Player",
+    "file": "Bayonetta.zip"
+   }
+  },
+  {
+   "id": "1575018556737847387",
+   "slug": "kanso",
+   "name": "Kanso",
+   "moduleId": "kanso",
+   "version": "1.3.2",
+   "author": "SaikoKurami",
+   "description": "A small, simple tweak to enhance your Mochy Music experience.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/kanso/icon.webp",
+   "banner": "media/kanso/banner.webp",
+   "previews": [
+    "media/kanso/preview-1.webp",
+    "media/kanso/preview-2.webp",
+    "media/kanso/preview-3.webp",
+    "media/kanso/preview-4.webp",
+    "media/kanso/preview-5.webp",
+    "media/kanso/preview-6.webp",
+    "media/kanso/preview-7.webp",
+    "media/kanso/preview-8.webp"
+   ],
+   "zip": "modules/kanso/kanso-1-3-2.zip",
+   "size": 5337488,
+   "updated": 1797003022950,
+   "versions": 1,
+   "origin": {
+    "post": "1575018556737847387",
+    "title": "Kanso",
+    "file": "Kanso_v1.3.2.zip"
+   }
+  },
+  {
+   "id": "1580841744122126396",
+   "slug": "aqua-ribbon-classic",
+   "name": "Mejiro Ardan",
+   "moduleId": "aqua-ribbon-classic",
+   "version": "6.2",
+   "author": "hn_.09",
+   "description": "Ardan's blue magic: glowing bird, floating lights, bass-reactive ribbon, spinning disc with a gold rim",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/aqua-ribbon-classic/icon.webp",
+   "banner": "media/aqua-ribbon-classic/banner.webp",
+   "previews": [
+    "media/aqua-ribbon-classic/preview-1.webp",
+    "media/aqua-ribbon-classic/preview-2.webp",
+    "media/aqua-ribbon-classic/preview-3.webp",
+    "media/aqua-ribbon-classic/preview-4.webp",
+    "media/aqua-ribbon-classic/preview-5.webp"
+   ],
+   "zip": "modules/aqua-ribbon-classic/aqua-ribbon-classic-6-2.zip",
+   "size": 821690,
+   "updated": 1797003210337,
+   "versions": 1,
+   "origin": {
+    "post": "1580841744122126396",
+    "title": "theme mejiro ardan👀",
+    "file": "Mejiro_Ardan_v6_2.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1580973900022550558",
+   "slug": "retrocrt",
+   "name": "RetroCRT",
+   "moduleId": "retrocrt",
+   "version": "1.0",
+   "author": "Community",
+   "description": "Mochy on an old green phosphor screen. Square everything, scanline covers, a tube that flickers on and types its own boot screen.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Retro & terminal"
+   ],
+   "icon": "media/retrocrt/icon.webp",
+   "banner": "media/retrocrt/banner.webp",
+   "previews": [
+    "media/retrocrt/preview-1.webp",
+    "media/retrocrt/preview-2.webp",
+    "media/retrocrt/preview-3.webp",
+    "media/retrocrt/preview-4.webp",
+    "media/retrocrt/preview-5.webp",
+    "media/retrocrt/preview-6.webp"
+   ],
+   "zip": "modules/retrocrt/retrocrt-1-0.zip",
+   "size": 75464,
+   "updated": 1797003950840,
+   "versions": 1,
+   "origin": {
+    "post": "1580973900022550558",
+    "title": "CRT type shi",
+    "file": "retrocrt.mochyymodule_2.zip"
+   }
+  },
+  {
+   "id": "1577662144772571218",
+   "slug": "purewave",
+   "name": "Pure Wave",
+   "moduleId": "purewave",
+   "version": "1.5",
+   "author": "mxnulpz",
+   "description": "Apple Music style music player.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/purewave/icon.webp",
+   "banner": "media/purewave/banner.webp",
+   "previews": [
+    "media/purewave/preview-1.webp",
+    "media/purewave/preview-2.webp",
+    "media/purewave/preview-3.webp",
+    "media/purewave/preview-4.webp",
+    "media/purewave/preview-5.webp",
+    "media/purewave/preview-6.webp",
+    "media/purewave/preview-7.webp",
+    "media/purewave/preview-8.webp"
+   ],
+   "zip": "modules/purewave/purewave-1-5.zip",
+   "size": 4700036,
+   "updated": 1797004581671,
+   "versions": 1,
+   "origin": {
+    "post": "1577662144772571218",
+    "title": "Pure Wave",
+    "file": "Pure_Wave_v1.5.zip"
+   }
+  },
+  {
+   "id": "1580800212082098187",
+   "slug": "amazon-mochy-player",
+   "name": "Amazon Mochy",
+   "moduleId": "amazon-mochy-player",
+   "version": "1.22",
+   "author": "Community",
+   "description": "Amazon Mochy — a faithful take on the Amazon Music now-playing screen: a dark, deep-blue background that follows your cover, a cover you can choose in the module settings (classic rounded or immersive full-screen that melts into the background), bold title and artist, a Letra pill that opens an Amazon-style lyrics page (centered, spaced, tap a line to jump, translate button), a slim progress bar with the audio quality in the middle, soft translucent controls and a row of round action buttons (share, cast, queue and more). A one-line lyrics bar under the title and artist follows the song; tap it to open the full lyrics. Tap the title or artist to open the song info. The audio quality (Opus, AAC, FLAC, Dolby Atmos, Hi-Res…) shows in full with a wave icon in front.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Lossless"
+   ],
+   "icon": "media/amazon-mochy-player/icon.webp",
+   "banner": "media/amazon-mochy-player/banner.webp",
+   "previews": [
+    "media/amazon-mochy-player/preview-1.webp",
+    "media/amazon-mochy-player/preview-2.webp",
+    "media/amazon-mochy-player/preview-3.webp",
+    "media/amazon-mochy-player/preview-4.webp",
+    "media/amazon-mochy-player/preview-5.webp",
+    "media/amazon-mochy-player/preview-6.webp",
+    "media/amazon-mochy-player/preview-7.webp"
+   ],
+   "zip": "modules/amazon-mochy-player/amazon-mochy-player-1-22.zip",
+   "size": 1040244,
+   "updated": 1797013599639,
+   "versions": 1,
+   "origin": {
+    "post": "1580800212082098187",
+    "title": "Amazon Mochy",
+    "file": "amazon-mochy-v1_22.zip"
+   }
+  },
+  {
+   "id": "1577479954755756084",
+   "slug": "idol-tape-deck",
+   "name": "Idol Tape Deck",
+   "moduleId": "idol-tape-deck",
+   "version": "5.0",
+   "author": "flordelunazul",
+   "description": "A cassette-deck player with spinning reels, VU meters and karaoke-style lyrics, in Miku and Teto editions. It also themes your Mochy home page with Quick Dial, queue, artists and downloads, plus a tape-key nav bar and a cassette mini player. v5.0 adds live motion: a light running along the nav bar, shine and pulsing buttons on the library tiles, running lights on the section rules, an animated Quick Dial hero, and a bass-reactive halo with floating notes behind the cassette.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Cassette & tape",
+    "Anime & games"
+   ],
+   "icon": "media/idol-tape-deck/icon.webp",
+   "banner": "media/idol-tape-deck/banner.webp",
+   "previews": [
+    "media/idol-tape-deck/preview-1.webp",
+    "media/idol-tape-deck/preview-2.webp",
+    "media/idol-tape-deck/preview-3.webp",
+    "media/idol-tape-deck/preview-4.webp",
+    "media/idol-tape-deck/preview-5.webp",
+    "media/idol-tape-deck/preview-6.webp",
+    "media/idol-tape-deck/preview-7.webp",
+    "media/idol-tape-deck/preview-8.webp"
+   ],
+   "zip": "modules/idol-tape-deck/idol-tape-deck-5-0.zip",
+   "size": 2818598,
+   "updated": 1797024669881,
+   "versions": 1,
+   "origin": {
+    "post": "1577479954755756084",
+    "title": "Idol Tape Deck_ A Cassette Player in Miku & Teto",
+    "file": "idol-tape-deck-live-mochymodule.zip"
+   }
+  },
+  {
+   "id": "1580763576069529761",
+   "slug": "pukey-femme",
+   "name": "Femme",
+   "moduleId": "pukey-femme",
+   "version": "3.2.1",
+   "author": "flordelunazul",
+   "description": "A candle-lit portrait of Femme for PUKEY GODDESS SHOT TRICK: your animated art hangs in an ornate frame on the wall of a hellish bar, the progress bar is a brass chain pulled along by a little padlock, controls are gothic arches standing on a brass rail.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/pukey-femme/icon.webp",
+   "banner": "media/pukey-femme/banner.webp",
+   "previews": [
+    "media/pukey-femme/preview-1.webp",
+    "media/pukey-femme/preview-2.webp",
+    "media/pukey-femme/preview-3.webp",
+    "media/pukey-femme/preview-4.webp",
+    "media/pukey-femme/preview-5.webp",
+    "media/pukey-femme/preview-6.webp",
+    "media/pukey-femme/preview-7.webp",
+    "media/pukey-femme/preview-8.webp"
+   ],
+   "zip": "modules/pukey-femme/pukey-femme-3-2-1.zip",
+   "size": 12153472,
+   "updated": 1797036913827,
+   "versions": 2,
+   "origin": {
+    "post": "1580763576069529761",
+    "title": "Femme",
+    "file": "femme-portrait-mochymodule.zip"
+   }
+  },
+  {
+   "id": "1574226905736028180",
+   "slug": "afterglow-mirror",
+   "name": "AURORA MIRROR V-5",
+   "moduleId": "afterglow-mirror",
+   "version": "5.1",
+   "author": "XENOX",
+   "description": "FOR THOSE WHO PREFER CLEAN MUSIC PLAYER",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/afterglow-mirror/icon.webp",
+   "banner": "media/afterglow-mirror/banner.webp",
+   "previews": [
+    "media/afterglow-mirror/preview-1.webp",
+    "media/afterglow-mirror/preview-2.webp",
+    "media/afterglow-mirror/preview-3.webp",
+    "media/afterglow-mirror/preview-4.webp",
+    "media/afterglow-mirror/preview-5.webp",
+    "media/afterglow-mirror/preview-6.webp",
+    "media/afterglow-mirror/preview-7.webp",
+    "media/afterglow-mirror/preview-8.webp"
+   ],
+   "zip": "modules/afterglow-mirror/afterglow-mirror-5-1.zip",
+   "size": 1140456,
+   "updated": 1797037076616,
+   "versions": 1,
+   "origin": {
+    "post": "1574226905736028180",
+    "title": "AURORA MIRROR",
+    "file": "AURORA_MIRROR_V6.zip"
+   }
+  },
+  {
+   "id": "1578346328650420336",
+   "slug": "journey-log",
+   "name": "Journey Log",
+   "moduleId": "journey-log",
+   "version": "2.6.1",
+   "author": "flordelunazul",
+   "description": "Journey Log 2.6: new rune play/pause button, living player (falling petals, aura, travelling border spark) and drifting mana over the home and library art.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/journey-log/icon.webp",
+   "banner": "media/journey-log/banner.webp",
+   "previews": [
+    "media/journey-log/preview-1.webp",
+    "media/journey-log/preview-2.webp",
+    "media/journey-log/preview-3.webp",
+    "media/journey-log/preview-4.webp",
+    "media/journey-log/preview-5.webp",
+    "media/journey-log/preview-6.webp",
+    "media/journey-log/preview-7.webp",
+    "media/journey-log/preview-8.webp"
+   ],
+   "zip": "modules/journey-log/journey-log-2-6-1.zip",
+   "size": 10468787,
+   "updated": 1797037823068,
+   "versions": 1,
+   "origin": {
+    "post": "1578346328650420336",
+    "title": "Journey Log",
+    "file": "journey-log-mochymodule.zip"
+   }
+  },
+  {
+   "id": "1577300316846690424",
+   "slug": "quartet",
+   "name": "Quartet",
+   "moduleId": "quartet",
+   "version": "4.7.6",
+   "author": "flordelunazul",
+   "description": "Six players in one module: Chart recorder, Editorial, Dot matrix, Trail, Index card and Halftone poster, with matching Home, Library and Settings pages, navigation bar, mini player and a styled lyrics page you open by tapping the lyrics.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs"
+   ],
+   "icon": "media/quartet/icon.webp",
+   "banner": "media/quartet/banner.webp",
+   "previews": [
+    "media/quartet/preview-1.webp",
+    "media/quartet/preview-2.webp",
+    "media/quartet/preview-3.webp",
+    "media/quartet/preview-4.webp",
+    "media/quartet/preview-5.webp",
+    "media/quartet/preview-6.webp",
+    "media/quartet/preview-7.webp",
+    "media/quartet/preview-8.webp"
+   ],
+   "zip": "modules/quartet/quartet-4-7-6.zip",
+   "size": 3846518,
+   "updated": 1797045045070,
+   "versions": 1,
+   "origin": {
+    "post": "1577300316846690424",
+    "title": "Quartet",
+    "file": "quartet-halftone-fix6-mochymodule.zip"
+   }
+  },
+  {
+   "id": "1581151674091704371",
+   "slug": "phantom-heart",
+   "name": "Phantom Heart — Persona 5 Royal",
+   "moduleId": "phantom-heart",
+   "version": "3.0.0",
+   "author": "Kenpachi",
+   "description": "Rediseño total Persona 5 Royal para Mochy Music: UI roja/negra/marfil, barras tipo píldora, home Phantom Hub nuevo y reproductor estilo Calling Card.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/phantom-heart/icon.webp",
+   "banner": "media/phantom-heart/banner.webp",
+   "previews": [
+    "media/phantom-heart/preview-1.webp",
+    "media/phantom-heart/preview-2.webp"
+   ],
+   "zip": "modules/phantom-heart/phantom-heart-3-0-0.zip",
+   "size": 629553,
+   "updated": 1797046355511,
+   "versions": 1,
+   "origin": {
+    "post": "1581151674091704371",
+    "title": "Persona 5 Royal",
+    "file": "phantom-heart-persona5.mochyymodule.zip"
+   },
+   "category": "looks"
+  },
+  {
+   "id": "1580462180300623882",
+   "slug": "clean-stream-player",
+   "name": "Mochi Blend",
+   "moduleId": "clean-stream-player",
+   "version": "1.46",
+   "author": "Community",
+   "description": "Mochi Blend — The best of two worlds. A clean, modern player with Canvas support and a dynamic background that adapts to the colors of every song. Choose your cover in the module settings: a classic rounded cover or an immersive full-screen cover that melts into the background. Smooth translucent controls, quick access to like, shuffle, repeat, audio quality and lyrics, plus Equalizer and Queue at your fingertips. Tap the title or artist to open the song info. Your music, your style. Pick English or Español in the module settings.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/clean-stream-player/icon.webp",
+   "banner": "media/clean-stream-player/banner.webp",
+   "previews": [
+    "media/clean-stream-player/preview-1.webp",
+    "media/clean-stream-player/preview-2.webp",
+    "media/clean-stream-player/preview-3.webp",
+    "media/clean-stream-player/preview-4.webp",
+    "media/clean-stream-player/preview-5.webp",
+    "media/clean-stream-player/preview-6.webp",
+    "media/clean-stream-player/preview-7.webp",
+    "media/clean-stream-player/preview-8.webp"
+   ],
+   "zip": "modules/clean-stream-player/clean-stream-player-1-46.zip",
+   "size": 1080998,
+   "updated": 1797051190757,
+   "versions": 1,
+   "origin": {
+    "post": "1580462180300623882",
+    "title": "Mochy Blend",
+    "file": "mochi-blend-v46_mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1581181630100410460",
+   "slug": "kafka-glaseado",
+   "name": "Kafka · Glaseado",
+   "moduleId": "kafka-glaseado",
+   "version": "2.7.2",
+   "author": "Kayn",
+   "description": "Kafka en cristal esmerilado: reproductor tipo collage con polaroid, disco y pegatinas, fuente cursiva Crimson Text y paleta violeta.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Anime & games"
+   ],
+   "icon": "media/kafka-glaseado/icon.webp",
+   "banner": "media/kafka-glaseado/banner.webp",
+   "previews": [
+    "media/kafka-glaseado/preview-1.webp",
+    "media/kafka-glaseado/preview-2.webp",
+    "media/kafka-glaseado/preview-3.webp"
+   ],
+   "zip": "modules/kafka-glaseado/kafka-glaseado-2-7-2.zip",
+   "size": 7778820,
+   "updated": 1797053534881,
+   "versions": 1,
+   "origin": {
+    "post": "1581181630100410460",
+    "title": "Kafka",
+    "file": "kafka_theme.zip"
+   }
+  },
+  {
+   "id": "1580368271893463150",
+   "slug": "spotify-style",
+   "name": "Spotify Style",
+   "moduleId": "spotify-style",
+   "version": "4.4",
+   "author": "Community",
+   "description": "Spotify style: player, full-cover player with lyric line and devices/share/queue row, translucent bottom bar (optional song colour) and mini player. Native Mochy home. English by default, Spanish optional. Repeat icon with its own repeat-one state, verified badge, horizontal mode for phone and tablet that fills the screen (phone: list + full cover player; tablet: two coloured panes). Full cover follows Mochy's own canvas / video settings",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/spotify-style/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/spotify-style/preview-1.webp",
+    "media/spotify-style/preview-2.webp",
+    "media/spotify-style/preview-3.webp",
+    "media/spotify-style/preview-4.webp",
+    "media/spotify-style/preview-5.webp",
+    "media/spotify-style/preview-6.webp",
+    "media/spotify-style/preview-7.webp",
+    "media/spotify-style/preview-8.webp"
+   ],
+   "zip": "modules/spotify-style/spotify-style-4-4.zip",
+   "size": 205102,
+   "updated": 1797062732500,
+   "versions": 1,
+   "origin": {
+    "post": "1580368271893463150",
+    "title": "Spotify",
+    "file": "spotify-style-v4_4_mochyymodule.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1581310088520405166",
+   "slug": "horizon",
+   "name": "Horizon",
+   "moduleId": "horizon",
+   "version": "1.0",
+   "author": "priyanshuroydev aka Quantum Punk",
+   "description": "Beat-reactive gradient player with synced karaoke lyrics in 30 colours, a wavy seek bar and an animated lossless logo.",
+   "kind": "source",
+   "tags": [
+    "Sources",
+    "Lossless"
+   ],
+   "icon": "media/horizon/icon.webp",
+   "banner": "media/horizon/banner.webp",
+   "previews": [
+    "media/horizon/preview-1.webp",
+    "media/horizon/preview-2.webp"
+   ],
+   "zip": "modules/horizon/horizon-1-0.zip",
+   "size": 3463156,
+   "updated": 1797084104424,
+   "versions": 1,
+   "origin": {
+    "post": "1581310088520405166",
+    "title": "Horizon",
+    "file": "horizon-1.0.mochyymodule.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1581150837261082775",
+   "slug": "chibi-otaku",
+   "name": "Project Mochy",
+   "moduleId": "chibi-otaku",
+   "version": "4.11",
+   "author": "Lianyi",
+   "description": "Kawaii and minimal: a chibi that sways to the beat, sings your lyrics and reacts to your likes. Your own layered characters, light or dark theme and a sky-blue main colour.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/chibi-otaku/icon.webp",
+   "banner": "media/chibi-otaku/banner.webp",
+   "previews": [
+    "media/chibi-otaku/preview-1.webp",
+    "media/chibi-otaku/preview-2.webp",
+    "media/chibi-otaku/preview-3.webp",
+    "media/chibi-otaku/preview-4.webp",
+    "media/chibi-otaku/preview-5.webp"
+   ],
+   "zip": "modules/chibi-otaku/chibi-otaku-4-11.zip",
+   "size": 2444876,
+   "updated": 1797094706771,
+   "versions": 1,
+   "origin": {
+    "post": "1581150837261082775",
+    "title": "Proyect Mochy",
+    "file": "project-mochy-4.11-en.mochyymodule.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1581410975205298446",
+   "slug": "mochy-masterpiece",
+   "name": "Mochy Masterpiece",
+   "moduleId": "mochy-masterpiece",
+   "version": "10.2.1",
+   "author": "Mochy Fusion",
+   "description": "A unified premium Mochy experience combining Still’s calm minimal player and floating lyrics, KrooFusion’s artwork-reactive AMOLED blur and glass mini-player, Amazon-style deep blue cover focus and lyrics panel, Kafka’s collage/polaroid accents and typography, Hämärä’s warm grain option, Moon Lights’ multilingual and player/lyrics/queue screen settings, VitroGlass shader-driven configurable liquid glass, Kanso’s customizable like color and animated mini controls, and Aurora’s clean restrained layout.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Glass",
+    "Anime & games",
+    "Minimal"
+   ],
+   "icon": "media/mochy-masterpiece/icon.webp",
+   "banner": "media/mochy-masterpiece/banner.webp",
+   "previews": [
+    "media/mochy-masterpiece/preview-1.webp",
+    "media/mochy-masterpiece/preview-2.webp",
+    "media/mochy-masterpiece/preview-3.webp",
+    "media/mochy-masterpiece/preview-4.webp",
+    "media/mochy-masterpiece/preview-5.webp"
+   ],
+   "zip": "modules/mochy-masterpiece/mochy-masterpiece-10-2-1.zip",
+   "size": 12695906,
+   "updated": 1797108239338,
+   "versions": 2,
+   "origin": {
+    "post": "1581410975205298446",
+    "title": "Module",
+    "file": "Mochy-Masterpiece-10.2.1-Android9plus.mochyymodule"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1581426939640676413",
+   "slug": "deezer-mochy-player",
+   "name": "Deezer Mochy",
+   "moduleId": "deezer-mochy-player",
+   "version": "1.9.7",
+   "author": "Josh",
+   "description": "A faithful take on the Deezer now-playing screen: solid background that takes the colour of the cover, square cover with the neighbouring songs peeking at the sides and a white Letras pill, share / download / add / like row, thin progress bar with a dot, centred title and artist - album line, repeat, previous, big play, next and shuffle, the song mix pill with the output and queue buttons, a Deezer-style lyrics page (big centred lines, mic bubble, close and report) and a black queue page with covers and drag to reorder.",
+   "kind": "source",
+   "tags": [
+    "Sources"
+   ],
+   "icon": "media/deezer-mochy-player/icon.webp",
+   "banner": "media/deezer-mochy-player/banner.webp",
+   "previews": [
+    "media/deezer-mochy-player/preview-1.webp",
+    "media/deezer-mochy-player/preview-2.webp",
+    "media/deezer-mochy-player/preview-3.webp",
+    "media/deezer-mochy-player/preview-4.webp",
+    "media/deezer-mochy-player/preview-5.webp",
+    "media/deezer-mochy-player/preview-6.webp",
+    "media/deezer-mochy-player/preview-7.webp"
+   ],
+   "zip": "modules/deezer-mochy-player/deezer-mochy-player-1-9-7.zip",
+   "size": 557944,
+   "updated": 1797113706607,
+   "versions": 1,
+   "origin": {
+    "post": "1581426939640676413",
+    "title": "Deezer Mochy",
+    "file": "deezer-mochy-v1_9_7_2.zip"
+   }
+  },
+  {
+   "id": "1580749037362090125",
+   "slug": "moon-lights",
+   "name": "Moon Lights",
+   "moduleId": "moon_lights",
+   "version": "rl6.25.8",
+   "author": "daybroken",
+   "description": "Simple, clean, perfect?",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/moon-lights/icon.webp",
+   "banner": "media/moon-lights/banner.webp",
+   "previews": [
+    "media/moon-lights/preview-1.webp",
+    "media/moon-lights/preview-2.webp",
+    "media/moon-lights/preview-3.webp",
+    "media/moon-lights/preview-4.webp",
+    "media/moon-lights/preview-5.webp",
+    "media/moon-lights/preview-6.webp",
+    "media/moon-lights/preview-7.webp",
+    "media/moon-lights/preview-8.webp"
+   ],
+   "zip": "modules/moon-lights/moon-lights-rl6-25-8.zip",
+   "size": 663609,
+   "updated": 1797114071603,
+   "versions": 1,
+   "origin": {
+    "post": "1580749037362090125",
+    "title": "MOON LIGHTS",
+    "file": "moon_lights_rl_6_25_8.zip"
+   }
+  },
+  {
+   "id": "1581420688496140498",
+   "slug": "ivory",
+   "name": "ivory",
+   "moduleId": "ivory",
+   "version": "2.1",
+   "author": "threnody6",
+   "description": "quietly beautiful — a clean player with Light, Dark and Canvas, tap the cover for lyrics",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Minimal"
+   ],
+   "icon": "media/ivory/icon.webp",
+   "banner": "media/ivory/banner.webp",
+   "previews": [
+    "media/ivory/preview-1.webp",
+    "media/ivory/preview-2.webp",
+    "media/ivory/preview-3.webp",
+    "media/ivory/preview-4.webp",
+    "media/ivory/preview-5.webp"
+   ],
+   "zip": "modules/ivory/ivory-2-1.zip",
+   "size": 773184,
+   "updated": 1797116342646,
+   "versions": 1,
+   "origin": {
+    "post": "1581420688496140498",
+    "title": "ivory",
+    "file": "ivory.mochyymodule.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1581339388397359154",
+   "slug": "ki-ni-natteru",
+   "name": "Ki Ni Natteru",
+   "moduleId": "ki-ni-natteru",
+   "version": "3.2",
+   "author": "flordelunazul",
+   "description": "Ink, paper and one lime-green accent, like the manga. Your illustrations sit in a taped manga panel framed by hand-drawn focus lines and change with every song (or pin one in Settings); the cover overlaps it like a sticker, the progress bar is an audio cable with a jack plug, lyrics live in a speech bubble and the play button is a spinning starburst. Home is a manga page with poster shortcuts, art bands and moving hazard tape; library, nav bar and mini player match.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Cassette & tape",
+    "Anime & games"
+   ],
+   "icon": "media/ki-ni-natteru/icon.webp",
+   "banner": "media/ki-ni-natteru/banner.webp",
+   "previews": [
+    "media/ki-ni-natteru/preview-1.webp",
+    "media/ki-ni-natteru/preview-2.webp",
+    "media/ki-ni-natteru/preview-3.webp",
+    "media/ki-ni-natteru/preview-4.webp",
+    "media/ki-ni-natteru/preview-5.webp",
+    "media/ki-ni-natteru/preview-6.webp",
+    "media/ki-ni-natteru/preview-7.webp",
+    "media/ki-ni-natteru/preview-8.webp"
+   ],
+   "zip": "modules/ki-ni-natteru/ki-ni-natteru-3-2.zip",
+   "size": 13257299,
+   "updated": 1797116637501,
+   "versions": 1,
+   "origin": {
+    "post": "1581339388397359154",
+    "title": "Ki ni Natteru",
+    "file": "ki-ni-natteru-v3-2.zip"
+   }
+  },
+  {
+   "id": "1581450525768024144",
+   "slug": "femme-soule-home",
+   "name": "Femme Soule",
+   "moduleId": "femme-soule-home",
+   "version": "1.4.0",
+   "author": "ISMAHELL",
+   "description": "Inicio gótico con logo enmarcado y reproductor con vinilo, fondo líquido y stickers opcionales. / Gothic home with a framed logo and a player with vinyl, liquid background and optional stickers.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Anime & games"
+   ],
+   "icon": "media/femme-soule-home/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/femme-soule-home/preview-1.webp",
+    "media/femme-soule-home/preview-2.webp",
+    "media/femme-soule-home/preview-3.webp",
+    "media/femme-soule-home/preview-4.webp"
+   ],
+   "zip": "modules/femme-soule-home/femme-soule-home-1-4-0.zip",
+   "size": 2418921,
+   "updated": 1797117587273,
+   "versions": 1,
+   "origin": {
+    "post": "1581450525768024144",
+    "title": "Drunken Goddess Reflux module Español_English",
+    "file": "femme-soule.mochyymodule.zip"
+   }
+  },
+  {
+   "id": "1581342994379051048",
+   "slug": "panopticon",
+   "name": "Panopticon",
+   "moduleId": "panopticon",
+   "version": "1",
+   "author": "Stern",
+   "description": "Will make you feeling being watched.",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/panopticon/icon.webp",
+   "banner": "media/panopticon/banner.webp",
+   "previews": [
+    "media/panopticon/preview-1.webp",
+    "media/panopticon/preview-2.webp",
+    "media/panopticon/preview-3.webp",
+    "media/panopticon/preview-4.webp"
+   ],
+   "zip": "modules/panopticon/panopticon-1.zip",
+   "size": 3089997,
+   "updated": 1797122213768,
+   "versions": 1,
+   "origin": {
+    "post": "1581342994379051048",
+    "title": "Panopticon",
+    "file": "Panopticon_vFULL.zip"
+   },
+   "category": "looks",
+   "subcategory": "theme"
+  },
+  {
+   "id": "1581472215659061268",
+   "slug": "spinning-disc",
+   "name": "spinning disc",
+   "moduleId": "spinning-disc",
+   "version": "1.0",
+   "author": "threnody6",
+   "description": "a spinning disc on a clean card, tap the disc for lyrics",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Minimal"
+   ],
+   "icon": "media/spinning-disc/icon.webp",
+   "banner": "media/spinning-disc/banner.webp",
+   "previews": [
+    "media/spinning-disc/preview-1.webp",
+    "media/spinning-disc/preview-2.webp",
+    "media/spinning-disc/preview-3.webp",
+    "media/spinning-disc/preview-4.webp",
+    "media/spinning-disc/preview-5.webp"
+   ],
+   "zip": "modules/spinning-disc/spinning-disc-1-0.zip",
+   "size": 651833,
+   "updated": 1797122775244,
+   "versions": 1,
+   "origin": {
+    "post": "1581472215659061268",
+    "title": "Spinning Disc",
+    "file": "spinning-disc.mochyymodule.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1581438434302623875",
+   "slug": "capri-virus",
+   "name": "Capri Virus",
+   "moduleId": "capri-virus",
+   "version": "2.5",
+   "author": "Community",
+   "description": "Capri corrupted your music player",
+   "kind": "player",
+   "tags": [
+    "Players"
+   ],
+   "icon": "media/capri-virus/icon.webp",
+   "banner": null,
+   "previews": [
+    "media/capri-virus/preview-1.webp",
+    "media/capri-virus/preview-2.webp",
+    "media/capri-virus/preview-3.webp",
+    "media/capri-virus/preview-4.webp",
+    "media/capri-virus/preview-5.webp",
+    "media/capri-virus/preview-6.webp",
+    "media/capri-virus/preview-7.webp"
+   ],
+   "zip": "modules/capri-virus/capri-virus-2-5.zip",
+   "size": 2829055,
+   "updated": 1797124568011,
+   "versions": 1,
+   "origin": {
+    "post": "1581438434302623875",
+    "title": "Capri virus",
+    "file": "capri-virus_mochyymodule_15.zip"
+   },
+   "category": "looks",
+   "subcategory": "player"
+  },
+  {
+   "id": "1581508149884493948",
+   "slug": "ellen-joe-carmesi-v3",
+   "name": "Ellen Joe · Carmesí v3",
+   "moduleId": "ellen-joe-carmesi-v3",
+   "version": "1.0.3",
+   "author": "Kayn",
+   "description": "Ellen Joe en rojo carmesí sobre negro: reproductor con polaroid ladeada, disco con dientes de tiburón, marco decorativo y fuente Poppins.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Vinyl & discs",
+    "Anime & games"
+   ],
+   "icon": "media/ellen-joe-carmesi-v3/icon.webp",
+   "banner": "media/ellen-joe-carmesi-v3/banner.webp",
+   "previews": [
+    "media/ellen-joe-carmesi-v3/preview-1.webp",
+    "media/ellen-joe-carmesi-v3/preview-2.webp"
+   ],
+   "zip": "modules/ellen-joe-carmesi-v3/ellen-joe-carmesi-v3-1-0-3.zip",
+   "size": 6129314,
+   "updated": 1797131338321,
+   "versions": 1,
+   "origin": {
+    "post": "1581508149884493948",
+    "title": "Ellen joe",
+    "file": "ellen_joe_theme_v3.zip"
+   }
+  },
+  {
+   "id": "1581555612104523808",
+   "slug": "link-triforce",
+   "name": "Link · Triforce",
+   "moduleId": "link-triforce",
+   "version": "1.0.0",
+   "author": "Rosinante",
+   "description": "Reproductor dorado de Hyrule: portada enmarcada con la Triforce, corazones, botones hexagonales y una Triforce que avanza con la canción. Fuente Cinzel y arte de Link.",
+   "kind": "player",
+   "tags": [
+    "Players",
+    "Anime & games"
+   ],
+   "icon": "media/link-triforce/icon.webp",
+   "banner": "media/link-triforce/banner.webp",
+   "previews": [
+    "media/link-triforce/preview-1.webp",
+    "media/link-triforce/preview-2.webp"
+   ],
+   "zip": "modules/link-triforce/link-triforce-1-0-0.zip",
+   "size": 3890759,
+   "updated": 1797142641808,
+   "versions": 2,
+   "origin": {
+    "post": "1581555612104523808",
+    "title": "Link",
+    "file": "Link_theme.zip"
+   }
+  }
+ ]
+}
